@@ -2971,9 +2971,9 @@
 		(fill
 			(type none)
 		)
-		(uuid "eeefb7a4-7c67-5df3-8fba-f7558bc168ac")
+		(uuid "66e3b18d-f684-51c7-9ce2-8bc6d99e476b")
 	)
-	(text "Spare hook switch contact (recommended)"
+	(text "Is the handset lifted?"
 		(exclude_from_sim no)
 		(at 14.605 105.664 0)
 		(effects
@@ -2984,7 +2984,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "75a4389c-8660-51e6-9a9b-e39c8fd4ff88")
+		(uuid "9adbdaa2-cbee-581e-b243-78fd1439e401")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -3121,7 +3121,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Spare contact"
+		(property "Value" "Hook contact"
 			(at 17.78 131.064 0)
 			(effects
 				(font
@@ -3403,9 +3403,9 @@
 			)
 		)
 	)
-	(text "A contact that moves with the hook switch but is not\nconnected to the phone's own wiring. It wakes the ESP32\nwhen the handset is lifted, so the AG1171 can stay off.\nA small lever switch works if the phone has no spare\ncontact. Without one, the ESP32 has to turn the AG1171\non about once a second to look."
+	(text "Borrows the hook contact that mutes the earpiece while the\nphone is hung up. On the phone's network block, move two hook\nswitch leads to J101: red from screw S, black from screw R.\nLeave the other wires on S and R.\n\nHung up: contact closed, HOOK low.\nLifted: contact open, HOOK high, which wakes the ESP32."
 		(exclude_from_sim no)
-		(at 17.78 158.75 0)
+		(at 17.78 157.48 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -3413,7 +3413,20 @@
 			)
 			(justify left top)
 		)
-		(uuid "bfe8f59f-ba07-5c91-ae80-315485c1f874")
+		(uuid "d4d48ea4-b2c3-5a05-b39f-a497e054c33d")
+	)
+	(text "Move BOTH leads. Nothing on J101 may still touch\nthe phone's wiring, which carries up to 72 V."
+		(exclude_from_sim no)
+		(at 17.78 180.34 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+				(color 170 60 40 1)
+			)
+			(justify left top)
+		)
+		(uuid "e4af808e-94b1-5a8c-86c8-5cfae29c6537")
 	)
 	(rectangle
 		(start 294.64 25.4)

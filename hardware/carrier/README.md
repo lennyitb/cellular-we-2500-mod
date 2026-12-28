@@ -8,7 +8,7 @@ It is meant to be built by hand on protoboard. Every part is a ready-made module
 | Sheet | What is on it |
 |---|---|
 | 1. Overview | How the parts connect |
-| 2. LilyGO board | Pin use on the T-SIM7670G S3 Standard (H802), battery, rear USB-C, spare hook switch contact |
+| 2. LilyGO board | Pin use on the T-SIM7670G S3 Standard (H802), battery, rear USB-C, hook switch contact |
 | 3. Two 5 V supplies | Two Adafruit 4654 booster modules: one for the phone line, one for the sound modules |
 | 4. Phone line | Silvertel Ag1171, level shifting, surge protection |
 | 5. Sound | PCM5102 module toward the phone, PCM1808 module from the phone |
@@ -36,7 +36,7 @@ It is meant to be built by hand on protoboard. Every part is a ready-made module
 | `SLIC_FR` | IO47 | out | High normally. Toggle at 20 Hz to ring |
 | `SLIC_RM` | IO36 | out | High only while ringing, at most a third of the time |
 | `SLIC_SHK` | IO14 | in | High when the handset is lifted. Only valid while `5V_EN` is high |
-| `HOOK` | IO15 | in | Spare switch contact. Can wake the ESP32 from deep sleep |
+| `HOOK` | IO15 | in | High when the handset is lifted, low when hung up. Can wake the ESP32 from deep sleep |
 | `VBUS_SNS` | IO9 | analog in | Half the USB voltage |
 | `I2S_BCLK`, `I2S_LRCK` | IO39, IO38 | in | Sound clocks, made by the PCM1808 module |
 | `I2S_TO_DAC`, `I2S_FROM_ADC` | IO16, IO37 | out, in | Sound data |
@@ -48,11 +48,37 @@ battery.
 ## Noticing that the handset was lifted
 
 - **In a call or while ringing**, the Ag1171 is on and `SLIC_SHK` shows it. A drop of about a second means the caller hung up.
-- **While idle**, the Ag1171 is off to save the battery. The spare contact on `HOOK` wakes the ESP32, which then turns the
-  Ag1171 on.
-- **Without a spare contact**, wake about once a second, set `5V_EN` high, wait 50 ms, read `SLIC_SHK`, and turn it off again.
-  This is estimated to average about 9 mA, or 200 mAh a day, before the ESP32's own use. Most of it is the Ag1171 and
-  refilling its capacitors.
+- **While idle**, the Ag1171 is off to save the battery. One of the hook switch's own contacts, wired to `HOOK`, wakes the
+  ESP32, which then turns the Ag1171 on.
+
+### Borrowing the hook contact
+
+The 2500's hook switch has three contacts in use. Lead colors and screws are from Bell System Practice 502-503-101
+([issue 5](https://www.telecomarchive.com/docs/bsp-archive/502/502-503-101_I5.pdf), figure 5, and
+[issue 10](https://www.telecomarchive.com/docs/bsp-archive/502/502-503-101_I10.pdf), figures 8 and 10):
+
+| Contact | Leads and screws | When lifted | Job |
+|---|---|---|---|
+| d-e | green on L1, white on F | closes | Connects one line wire |
+| b-c | yellow on L2, brown on C | closes | Connects the other line wire |
+| **f-g** | **red on S, black on R** | **opens** | **Shorts the earpiece while hung up, to mute clicks** |
+
+Some hook switches also have a slate lead (contact a) on L2. Leave it there. Sets with a polarity guard have the white and
+brown leads on the guard instead.
+
+This design borrows f-g, because the phone's line circuit works without it:
+
+1. With the battery out, take the hook switch's red lead off S and its black lead off R. Leave every other wire on those
+   screws. Other parts have red and black leads too, so follow each one back to the hook switch.
+2. Check with a meter that the two leads are connected to each other when hung up, not connected when lifted, and never
+   connected to L1, L2, S or R.
+3. Put them on J101, either way around.
+
+It is undone by moving the two leads back. The cost is that the earpiece may click as the handset is lifted or hung up. While
+hung up, about 0.03 mA flows through the contact, under 1 mAh a day.
+
+If f-g is missing or worn out, d-e can do the job: move its two leads to J101 and join L1 to F with a jumper (or L1 to the
+guard's T screw). The b-c contact still hangs up the line by itself. `HOOK` then works the other way around: low when lifted.
 
 ## Firmware notes
 
@@ -60,6 +86,8 @@ battery.
 - When the handset is lifted during a ring, set `SLIC_FR` high, wait more than 10 ms, then set `SLIC_RM` low, all within
   500 ms.
 - Run the I2S port as a slave. The PCM1808 module's crystal is the clock for everything, so set `SOUND_EN` high first.
+- Before deep sleep, set the wake-up on `HOOK` to the opposite of its present level, so a handset left off the hook doesn't
+  keep waking the ESP32. After waking, confirm with `SLIC_SHK`: a broken `HOOK` wire also reads as lifted.
 - While a booster is off, hold the output pins going to that part low.
 - Shut down at about 3.2 V. The LilyGO's protection only acts at about 2.4 V, as a last resort.
 
@@ -67,6 +95,7 @@ battery.
 
 - **PCM1808 modules differ between sellers.** Set the solder bridges to master mode, 48 kHz, I2S format. Some ship set to
   96 kHz. Pin labels vary too.
+- **Check the hook switch leads with a meter** before connecting J101, as described above. Phones get rewired over the years.
 - **Both boosters put out 5.2 V**, not 5.0 V. That is within the limits of everything they feed.
 - **Nothing senses the battery's temperature.** The LilyGO's charger has an input for a sensor, but LilyGO tied it off.
 - **LilyGO's schematic is titled T-A7670X-S3-Standard.** LilyGO's page for the T-SIM7670G Standard links to it, and the photo
