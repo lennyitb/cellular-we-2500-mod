@@ -27,7 +27,7 @@
 			(color 235 250 238 1)
 		)
 		(uuid "f7001bf2-881d-557a-90b9-265c3c26a0d0")
-		(property "Sheetname" "2. Cables to the LilyGO"
+		(property "Sheetname" "2. Cable to the LilyGO"
 			(at 134.62 62.23 0)
 			(effects
 				(font
@@ -180,7 +180,7 @@
 			(color 253 243 232 1)
 		)
 		(uuid "0695cae2-7e45-5b9d-8fe5-69f38a9127f7")
-		(property "Sheetname" "3. Battery and 5 V"
+		(property "Sheetname" "3. Battery and supplies"
 			(at 25.4 62.23 0)
 			(effects
 				(font
@@ -444,7 +444,7 @@
 			)
 		)
 	)
-	(text "Cables to the LilyGO, which holds\nthe ESP32, LTE radio, SIM, cell\nand charger. Also the hook\nswitch and LED bar sockets."
+	(text "Cable to the LilyGO, which holds\nthe ESP32, LTE radio, SIM, cell\nand charger. Also the hook\nswitch and LED bar sockets."
 		(exclude_from_sim no)
 		(at 138.43 106.68 0)
 		(effects
@@ -454,9 +454,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "4677a6eb-c697-5301-8a49-e8e601936577")
+		(uuid "429be762-7b5a-58f1-833b-17b41a3f6107")
 	)
-	(text "Reversed-cell protection,\nand a 5 V supply that is on\nonly for calls and ringing"
+	(text "Reversed-cell protection,\n3.3 V always on, and 5 V\nonly for calls and ringing"
 		(exclude_from_sim no)
 		(at 29.21 93.98 0)
 		(effects
@@ -466,7 +466,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "e0a9a33d-8cd3-56a3-beec-5ca75bf5783e")
+		(uuid "306d170d-053d-540f-8fbc-8e44291196a1")
 	)
 	(text "AG1171: talk power, bell\nringing, handset detection,\nring timer"
 		(exclude_from_sim no)
@@ -505,7 +505,7 @@
 		)
 		(uuid "93142cf5-6422-5c90-b1a2-4f0ddb4bd1be")
 	)
-	(text "The custom circuit board version. It replaces the protoboard. The LilyGO board still stands apart and joins it with three short cables."
+	(text "The custom circuit board version. It replaces the protoboard. The LilyGO board still stands apart and joins it with one flat cable and one battery cable."
 		(exclude_from_sim no)
 		(at 25.4 26.67 0)
 		(effects
@@ -515,7 +515,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "8a0709ce-d79e-56b2-bc07-2647ff73e4de")
+		(uuid "8048dddb-350f-513b-ab1e-c62df7200730")
 	)
 	(text "The LED bar is a small separate board with its own KiCad project, in ../led-bar."
 		(exclude_from_sim no)

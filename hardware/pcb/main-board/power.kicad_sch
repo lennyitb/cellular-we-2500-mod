@@ -5,14 +5,14 @@
 	(uuid "62c24e3d-04d3-5548-b505-2c31565eea48")
 	(paper "A3")
 	(title_block
-		(title "3. Battery and 5 V")
+		(title "3. Battery and supplies")
 		(date "2026-12-28")
 		(rev "A (draft)")
 		(company "Western Electric 2500 cell phone")
 		(comment 1 "Battery input and the supply for the phone line")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -23,7 +23,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -32,7 +32,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
+			(property "Value" "Conn_01x03"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -64,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -97,9 +97,9 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_01x03_1_1"
 				(rectangle
-					(start -1.27 1.27)
+					(start -1.27 3.81)
 					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
@@ -107,6 +107,17 @@
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -132,7 +143,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -150,7 +161,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -160,6 +171,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -605,6 +634,148 @@
 			(symbol "GND_1_1"
 				(pin power_in line
 					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VBUS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
 					(length 0)
 					(name ""
 						(effects
@@ -1858,6 +2029,305 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Regulator_Linear:XC6206PxxxMR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "XC6206PxxxMR"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+				(at 0 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.torexsemi.com/file/xc6206/XC6206.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Torex LDO Voltage Regulator Fixed Positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?3*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "XC6206PxxxMR_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "XC6206PxxxMR_1_1"
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 12.7 25.4)
@@ -1886,8 +2356,8 @@
 		(uuid "286d4c9a-d923-58de-b50d-eba7a2950394")
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 38.1 58.42 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 38.1 60.96 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1904,7 +2374,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LilyGO BAT and GND"
+		(property "Value" "LilyGO battery"
 			(at 27.94 51.054 0)
 			(effects
 				(font
@@ -1913,8 +2383,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 38.1 58.42 0)
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+			(at 38.1 60.96 0)
 			(hide yes)
 			(effects
 				(font
@@ -1923,7 +2393,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 58.42 0)
+			(at 38.1 60.96 0)
 			(hide yes)
 			(effects
 				(font
@@ -1931,8 +2401,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C158012"
-			(at 38.1 58.42 0)
+		(property "LCSC" "C144394"
+			(at 38.1 60.96 0)
 			(hide yes)
 			(effects
 				(font
@@ -1941,7 +2411,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 38.1 58.42 0)
+			(at 38.1 60.96 0)
 			(hide yes)
 			(effects
 				(font
@@ -1949,8 +2419,8 @@
 				)
 			)
 		)
-		(property "MPN" "B2B-XH-A"
-			(at 38.1 58.42 0)
+		(property "MPN" "B3B-XH-A"
+			(at 38.1 60.96 0)
 			(hide yes)
 			(effects
 				(font
@@ -1963,6 +2433,9 @@
 		)
 		(pin "2"
 			(uuid "c5e4ecd0-c7ee-582c-81e3-68875c4d8d21")
+		)
+		(pin "3"
+			(uuid "8b805bbb-99c5-5adf-8da3-d5ab7700dbb7")
 		)
 		(instances
 			(project "main-board"
@@ -2073,7 +2546,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 50.8 71.12 0)
+		(at 60.96 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -2081,7 +2554,7 @@
 		(dnp no)
 		(uuid "27e15a36-2326-516e-a5fd-86b1325da0b9")
 		(property "Reference" "#PWR203"
-			(at 50.8 76.2 0)
+			(at 60.96 76.2 0)
 			(hide yes)
 			(effects
 				(font
@@ -2090,7 +2563,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 76.2 0)
+			(at 60.96 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2098,7 +2571,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 71.12 0)
+			(at 60.96 71.12 0)
 			(hide yes)
 			(effects
 				(font
@@ -2107,7 +2580,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 71.12 0)
+			(at 60.96 71.12 0)
 			(hide yes)
 			(effects
 				(font
@@ -2122,6 +2595,62 @@
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
 					(reference "#PWR203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 48.26 71.12 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ad89a13-831c-5398-9ea6-074281ccfacb")
+		(property "Reference" "#PWR204"
+			(at 48.26 76.835 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 48.26 76.835 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2aa6c2b5-6608-52b3-ab04-e76c4b1b3a29")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "#PWR204")
 					(unit 1)
 				)
 			)
@@ -2222,8 +2751,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "8d27fd2d-71a7-5b4f-b20f-b74c5f29a15e")
-		(property "Reference" "#PWR205"
+		(uuid "2164a82e-423b-581b-8235-4926729e0d3b")
+		(property "Reference" "#PWR206"
 			(at 86.36 86.36 0)
 			(hide yes)
 			(effects
@@ -2259,12 +2788,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "73d6af8c-d786-5837-8435-7a982628e9e5")
+			(uuid "92c20ea7-7065-5030-b1c1-252ec8070087")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR205")
+					(reference "#PWR206")
 					(unit 1)
 				)
 			)
@@ -2278,8 +2807,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "2164a82e-423b-581b-8235-4926729e0d3b")
-		(property "Reference" "#PWR206"
+		(uuid "dcea7562-5a83-55ed-a2c4-05c3490aa75c")
+		(property "Reference" "#PWR207"
 			(at 165.1 48.26 0)
 			(hide yes)
 			(effects
@@ -2315,12 +2844,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "92c20ea7-7065-5030-b1c1-252ec8070087")
+			(uuid "90ec7346-828a-568b-9bcd-38bea614628e")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR206")
+					(reference "#PWR207")
 					(unit 1)
 				)
 			)
@@ -2421,8 +2950,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "0ab8b7e4-ed3c-5495-8f1a-5b8011230063")
-		(property "Reference" "#PWR208"
+		(uuid "cadacf03-1c19-5965-b932-592d75f1ab07")
+		(property "Reference" "#PWR209"
 			(at 121.92 74.93 0)
 			(hide yes)
 			(effects
@@ -2458,12 +2987,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "23d717a4-a8b3-592c-8178-4ee0fc83ec08")
+			(uuid "a1bf75f3-cb27-5105-b417-70716872076f")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR208")
+					(reference "#PWR209")
 					(unit 1)
 				)
 			)
@@ -2477,8 +3006,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "a47108c1-ee28-56c9-b398-d617e7b9378d")
-		(property "Reference" "#FLG209"
+		(uuid "60181ca7-1305-5ee7-910d-07b522769e37")
+		(property "Reference" "#FLG210"
 			(at 142.24 48.26 0)
 			(hide yes)
 			(effects
@@ -2515,18 +3044,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "8cc0d993-61ec-5ef2-b4e8-3cdb2f48de22")
+			(uuid "170ccec0-7c9e-5676-b652-eebeceba26a3")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#FLG209")
+					(reference "#FLG210")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "The battery is the one 18650 in the LilyGO's own holder, protected by the LilyGO.\n\nJ201 pin 1: LilyGO pin L16, BAT.   Pin 2: any LilyGO GND pin. Use 22 AWG wire or thicker.\n\nQ201 keeps this board dead if the cell is put in backward. Whether the LilyGO board itself\nsurvives that is unknown.\n\nJ201 is a different family from the other plugs, so it can't be mixed up with them."
+	(text "The battery is the one 18650 in the LilyGO's own holder, protected by the LilyGO.\n\nPin 1: LilyGO BAT (printed VBAT).   Pin 2: any LilyGO GND pin. Use 22 AWG wire or thicker.\nPin 3: LilyGO VBUS, optional, thin wire. It only tells the ESP32 that the charger is plugged in.\n\nQ201 keeps this board dead if the cell is put in backward. Whether the LilyGO board itself\nsurvives that is unknown."
 		(exclude_from_sim no)
 		(at 17.78 93.98 0)
 		(effects
@@ -2536,7 +3065,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "459ff254-769d-5bc0-9d1f-b8abf14377cd")
+		(uuid "ff14c3b3-3cfd-578f-80e9-40b24e5d30c2")
 	)
 	(text "Solder a 2 A fuse (Littelfuse 0251002) into the BAT wire at the LilyGO end.\nIt protects the wire as well as this board. Check + and - before inserting the cell."
 		(exclude_from_sim no)
@@ -2585,8 +3114,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "8255ba31-8a50-587a-bc30-115f446907ba")
-		(property "Reference" "#PWR210"
+		(uuid "89f58042-8548-52b4-b8f8-7f22a5929b48")
+		(property "Reference" "#PWR211"
 			(at 210.82 45.72 0)
 			(hide yes)
 			(effects
@@ -2622,12 +3151,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "96c79ee7-a300-5ecb-8a61-ce3990bd9296")
+			(uuid "6b9676b0-d321-5c16-a0a5-5cb70bd459a7")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR210")
+					(reference "#PWR211")
 					(unit 1)
 				)
 			)
@@ -2813,8 +3342,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "5b2fa3dc-91c2-50d7-b89e-e7ec6ab6fa70")
-		(property "Reference" "#PWR213"
+		(uuid "a9901e01-344d-5dae-9057-3d9a9c055950")
+		(property "Reference" "#PWR214"
 			(at 218.44 78.74 0)
 			(hide yes)
 			(effects
@@ -2850,12 +3379,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2eac3dee-2fb0-5266-b287-10d0928cd5c7")
+			(uuid "484c0f98-1ef6-5f45-9a78-67e5f8647696")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR213")
+					(reference "#PWR214")
 					(unit 1)
 				)
 			)
@@ -2968,8 +3497,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "7b8c3522-6fc5-5a7e-adbf-c997f747737b")
-		(property "Reference" "#PWR215"
+		(uuid "e8b82190-12a6-5117-aaf8-2b7e96296215")
+		(property "Reference" "#PWR216"
 			(at 261.62 96.52 0)
 			(hide yes)
 			(effects
@@ -3005,12 +3534,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ba50fbe3-32aa-5974-a133-12d4ba79f4c1")
+			(uuid "e26d8ac2-2595-5aac-a58f-a07f0540ec61")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR215")
+					(reference "#PWR216")
 					(unit 1)
 				)
 			)
@@ -3122,8 +3651,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "37a1f5ca-1073-58e2-be63-570a9b51ee6f")
-		(property "Reference" "#PWR217"
+		(uuid "0a7d69f5-c6ca-5f0c-aee7-a4d7405ca385")
+		(property "Reference" "#PWR218"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(effects
@@ -3159,12 +3688,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "be667aef-9a63-5225-9218-3eb6c176f3c4")
+			(uuid "09ca14e1-b870-5fe2-9850-5b2320c6928c")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR217")
+					(reference "#PWR218")
 					(unit 1)
 				)
 			)
@@ -3352,8 +3881,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "e338c2a0-b79e-5810-b7c8-b63ab6ef20a8")
-		(property "Reference" "#PWR220"
+		(uuid "222c1cd5-be93-527c-9efb-122025bc9592")
+		(property "Reference" "#PWR221"
 			(at 287.02 106.68 0)
 			(hide yes)
 			(effects
@@ -3389,12 +3918,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a6dc6ff2-738b-567a-b90a-8dc5e026f1da")
+			(uuid "270389a9-6ccd-5615-95be-02bda5f9ce0f")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR220")
+					(reference "#PWR221")
 					(unit 1)
 				)
 			)
@@ -3582,8 +4111,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "d91c3ee2-9a43-5c66-afbb-9fe2d6e93d41")
-		(property "Reference" "#PWR223"
+		(uuid "c40d0e46-4644-5eee-bb10-a8a5b7ee7ea1")
+		(property "Reference" "#PWR224"
 			(at 322.58 93.98 0)
 			(hide yes)
 			(effects
@@ -3619,12 +4148,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c72c0990-ee2c-5cfa-a851-fff5e3b7ecee")
+			(uuid "22348015-0339-510b-8ddf-329dcb3ca387")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR223")
+					(reference "#PWR224")
 					(unit 1)
 				)
 			)
@@ -3725,8 +4254,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "7ebc0cf2-4df7-5e39-a7b9-29d5b76c8701")
-		(property "Reference" "#PWR225"
+		(uuid "ed27bb94-0755-534a-95c6-a7637fa2822e")
+		(property "Reference" "#PWR226"
 			(at 340.36 93.98 0)
 			(hide yes)
 			(effects
@@ -3762,12 +4291,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "065b2632-047b-58f0-b13e-f519bb8e52e2")
+			(uuid "e859f94d-12b5-57f9-8c63-f2c2d57a1068")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR225")
+					(reference "#PWR226")
 					(unit 1)
 				)
 			)
@@ -3868,8 +4397,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "92b39cb7-51f7-51be-8d0a-ab19a9519b4a")
-		(property "Reference" "#PWR227"
+		(uuid "6ab45b38-d9a1-5637-b56d-d748106ae2c9")
+		(property "Reference" "#PWR228"
 			(at 358.14 93.98 0)
 			(hide yes)
 			(effects
@@ -3905,12 +4434,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f35f7450-7321-5df4-8b85-82d8b7807f3f")
+			(uuid "a38ca45d-973c-5248-b019-ac5a1c0efb2f")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR227")
+					(reference "#PWR228")
 					(unit 1)
 				)
 			)
@@ -3924,8 +4453,8 @@
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "6ab45b38-d9a1-5637-b56d-d748106ae2c9")
-		(property "Reference" "#PWR228"
+		(uuid "9829f76a-7524-5603-b406-3be2222995eb")
+		(property "Reference" "#PWR229"
 			(at 381 60.96 0)
 			(hide yes)
 			(effects
@@ -3961,12 +4490,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a38ca45d-973c-5248-b019-ac5a1c0efb2f")
+			(uuid "fd35ccb8-06d3-5fd4-bc26-565aa2c30054")
 		)
 		(instances
 			(project "main-board"
 				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
-					(reference "#PWR228")
+					(reference "#PWR229")
 					(unit 1)
 				)
 			)
@@ -3986,6 +4515,588 @@
 	)
 	(rectangle
 		(start 12.7 154.94)
+		(end 190.5 243.84)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 90 110 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "814db0d1-6dc9-5015-b32f-47305a5ed084")
+	)
+	(text "3.3 V for the logic, always on"
+		(exclude_from_sim no)
+		(at 14.605 156.464 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 90 110 150 1)
+			)
+			(justify left top)
+		)
+		(uuid "512070d9-d9dd-52c7-8c88-04c6078d748d")
+	)
+	(symbol
+		(lib_id "Regulator_Linear:XC6206PxxxMR")
+		(at 101.6 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b1ca7f31-260f-5b37-8e3c-978d75326512")
+		(property "Reference" "U203"
+			(at 93.98 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XC6206P332MR"
+			(at 93.98 171.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 101.6 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5446"
+			(at 101.6 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Torex"
+			(at 101.6 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XC6206P332MR-G"
+			(at 101.6 177.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa2580f8-4f8b-5699-a592-ac44145f58d5")
+		)
+		(pin "2"
+			(uuid "5dc9dcaa-0b69-5418-a56d-2504fc213768")
+		)
+		(pin "3"
+			(uuid "0cb84310-f555-5011-a769-87a7e70685f9")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "U203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 58.42 172.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "0b1fdc66-7d2e-5d85-8d87-3561d0ec9366")
+		(property "Reference" "#PWR231"
+			(at 58.42 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 58.42 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1fd35d89-b33e-5821-b23a-fab64a8174d2")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "#PWR231")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 73.66 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7ea62d8c-cf73-5a6b-9a1d-81d9a4e27734")
+		(property "Reference" "C207"
+			(at 76.454 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 76.454 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 73.66 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 73.66 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 73.66 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 73.66 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "221b7640-261f-5225-947e-5ff798ba31ec")
+		)
+		(pin "2"
+			(uuid "01d73acc-90d5-5d84-b9d8-d946c624d71f")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "C207")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "80004c3b-97fe-5a3e-840a-d1592b6bf1f7")
+		(property "Reference" "#PWR233"
+			(at 73.66 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 189.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 189.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cab2cc58-1280-53be-8b5e-105123f48272")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "#PWR233")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "83d8aec4-98cf-5154-8198-6896df652d78")
+		(property "Reference" "#PWR234"
+			(at 101.6 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 189.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 189.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c224e48d-20b7-51e7-b3eb-91d031b4f88c")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "#PWR234")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 149.86 172.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "b9b65783-952f-56c3-99a0-fccdf395b804")
+		(property "Reference" "#PWR235"
+			(at 149.86 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 149.86 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "939163c9-4325-5659-a840-da18ded76071")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "#PWR235")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 129.54 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8fc4908a-1420-5597-b9aa-a32c3ec589ec")
+		(property "Reference" "C208"
+			(at 132.334 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 132.334 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 129.54 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 129.54 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 129.54 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 129.54 182.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b178c937-3e00-5dbc-bcc2-587cbb730835")
+		)
+		(pin "2"
+			(uuid "e0a7b3c2-5159-54d9-8d18-97d2a7aee0c0")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "C208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e3184054-c241-5ce8-b4a0-65b16dd60418")
+		(property "Reference" "#PWR237"
+			(at 129.54 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 189.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 189.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cae0137f-fdab-5d83-b5d7-2c095bab080d")
+		)
+		(instances
+			(project "main-board"
+				(path "/b2ea2b7a-bd46-50ad-94b3-3467a29fadd2/0695cae2-7e45-5b9d-8fe5-69f38a9127f7"
+					(reference "#PWR237")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Feeds the codec's digital side, the ring timer, the pull-ups and the LED bar.\nU203 itself draws about 1 uA. When the cell runs low, +3V3 sags with it, which is harmless."
+		(exclude_from_sim no)
+		(at 17.78 205.74 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "f01bf7bf-a0ca-52ca-bde9-2414de4ca9de")
+	)
+	(rectangle
+		(start 198.12 154.94)
 		(end 406.4 243.84)
 		(stroke
 			(width 0.2)
@@ -3999,7 +5110,7 @@
 	)
 	(text "What runs from what"
 		(exclude_from_sim no)
-		(at 14.605 156.464 0)
+		(at 200.025 156.464 0)
 		(effects
 			(font
 				(size 2 2)
@@ -4008,55 +5119,67 @@
 			)
 			(justify left top)
 		)
-		(uuid "abcbe390-da14-5677-92e4-6df0e9378731")
+		(uuid "445b8dd9-0472-53d1-9bc3-b1d2da599acb")
 	)
-	(text "USB-C plugged in:   the LilyGO board runs from USB and charges its cell at up to 0.5 A."
+	(text "USB-C plugged in:   the LilyGO board runs from USB and charges its cell\nat up to 0.5 A."
 		(exclude_from_sim no)
-		(at 17.78 167.64 0)
+		(at 203.2 167.64 0)
 		(effects
 			(font
-				(size 1.6 1.6)
+				(size 1.5 1.5)
 				(color 60 80 130 1)
 			)
 			(justify left top)
 		)
-		(uuid "e0f0b5d0-a68e-5a0f-bcf6-11e73fef3975")
+		(uuid "05eb2b13-580f-5e75-b71e-0bfe281985c0")
 	)
-	(text "On battery:   the cell runs the LilyGO board through its slide switch, and U202 when a call or ring needs it. The slide switch does not turn off U202; 5V_EN does."
+	(text "On battery:   the cell runs the LilyGO board through its slide switch, and\nthis board directly. The slide switch does not turn off this board."
 		(exclude_from_sim no)
-		(at 17.78 177.8 0)
+		(at 203.2 180.34 0)
 		(effects
 			(font
-				(size 1.6 1.6)
+				(size 1.5 1.5)
 				(color 60 80 130 1)
 			)
 			(justify left top)
 		)
-		(uuid "e66bb822-aaec-5e2d-92e9-4ee6041b9988")
+		(uuid "fa8ba6fb-122a-5334-b67c-d39d8406c809")
 	)
-	(text "+3V3:   made on the LilyGO board. It is always on, and feeds only the codec's digital side, the ring timer, the pull-ups and the LED bar."
+	(text "+5V:   on only while 5V_EN is high, during calls and ringing."
 		(exclude_from_sim no)
-		(at 17.78 187.96 0)
+		(at 203.2 193.04 0)
 		(effects
 			(font
-				(size 1.6 1.6)
+				(size 1.5 1.5)
 				(color 60 80 130 1)
 			)
 			(justify left top)
 		)
-		(uuid "e98ef4a9-81de-5fde-89ae-10d61589ca28")
+		(uuid "be322984-96e4-5fbc-b40a-a3755d005814")
 	)
-	(text "+3.3VA:   a quiet supply made from +5V on sheet 5. It is on only during calls and ringing."
+	(text "+3V3:   always on, made here from the battery."
 		(exclude_from_sim no)
-		(at 17.78 198.12 0)
+		(at 203.2 201.93 0)
 		(effects
 			(font
-				(size 1.6 1.6)
+				(size 1.5 1.5)
 				(color 60 80 130 1)
 			)
 			(justify left top)
 		)
-		(uuid "e50fabfc-3301-54bc-9f0c-b25e37ef5830")
+		(uuid "a3aefefe-4ec9-5e40-a77b-c2178e67f4a0")
+	)
+	(text "+3.3VA:   a quiet supply made from +5V on sheet 5, so it is on only with +5V."
+		(exclude_from_sim no)
+		(at 203.2 210.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "475c504a-b7a8-534d-a517-25c3b26b4f40")
 	)
 	(wire
 		(pts
@@ -4072,24 +5195,35 @@
 	(wire
 		(pts
 			(xy 43.18 60.96)
-			(xy 50.8 60.96)
+			(xy 60.96 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05ce075c-2ea8-5880-8a12-4927e8209730")
+		(uuid "d8f4c1c5-6ea2-5a4b-904a-d867892c058f")
 	)
 	(wire
 		(pts
-			(xy 50.8 60.96)
-			(xy 50.8 71.12)
+			(xy 43.18 63.5)
+			(xy 48.26 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5134f55c-333a-5875-9e7e-57912e0c9b5d")
+		(uuid "37fdde1e-4887-5a96-be71-b7996ff71383")
+	)
+	(wire
+		(pts
+			(xy 48.26 63.5)
+			(xy 48.26 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39a2b950-48b8-5423-8308-45f8f842ca16")
 	)
 	(wire
 		(pts
@@ -4101,6 +5235,72 @@
 			(type default)
 		)
 		(uuid "598a17e2-83df-5c1f-adad-cd82ba852344")
+	)
+	(wire
+		(pts
+			(xy 58.42 172.72)
+			(xy 58.42 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caf26297-a884-55d3-ab8f-66a8a0b8b255")
+	)
+	(wire
+		(pts
+			(xy 58.42 177.8)
+			(xy 73.66 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b7b0ac5-c234-5210-bc1d-aabebb671cfa")
+	)
+	(wire
+		(pts
+			(xy 60.96 60.96)
+			(xy 60.96 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b968530-8806-5222-bcc1-1c7ac07017ad")
+	)
+	(wire
+		(pts
+			(xy 73.66 177.8)
+			(xy 73.66 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d1ece50-1bd2-5034-bbd4-ca58808b918d")
+	)
+	(wire
+		(pts
+			(xy 73.66 177.8)
+			(xy 93.98 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee3a7490-828c-5f96-a3c9-c60d33f604fc")
+	)
+	(wire
+		(pts
+			(xy 73.66 186.69)
+			(xy 73.66 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f59ae949-2757-5474-b610-39e9591344f1")
 	)
 	(wire
 		(pts
@@ -4137,6 +5337,28 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 185.42)
+			(xy 101.6 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cd54465-6299-5e46-bec1-25bbb1cd092c")
+	)
+	(wire
+		(pts
+			(xy 109.22 177.8)
+			(xy 129.54 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fd5c05b-beaa-5285-ba69-697b4bc19571")
+	)
+	(wire
+		(pts
 			(xy 121.92 58.42)
 			(xy 121.92 59.69)
 		)
@@ -4170,6 +5392,39 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 177.8)
+			(xy 129.54 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92966667-1d8d-5a5a-aa15-5357aa1f182b")
+	)
+	(wire
+		(pts
+			(xy 129.54 177.8)
+			(xy 149.86 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dfa6d19-acfa-56f6-9d3b-b3d7a0d956f9")
+	)
+	(wire
+		(pts
+			(xy 129.54 186.69)
+			(xy 129.54 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4515b12d-079a-537d-81ca-701b590d7507")
+	)
+	(wire
+		(pts
 			(xy 142.24 53.34)
 			(xy 142.24 58.42)
 		)
@@ -4189,6 +5444,17 @@
 			(type default)
 		)
 		(uuid "acfe0b0d-b4ab-5c99-9e3d-38f89d89415b")
+	)
+	(wire
+		(pts
+			(xy 149.86 172.72)
+			(xy 149.86 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c36d6f9b-a277-5eb3-a1cb-8a52fc0635f0")
 	)
 	(wire
 		(pts
@@ -4620,10 +5886,22 @@
 		(uuid "af0c4f40-3a96-5dcc-b37c-8403f6b055ae")
 	)
 	(junction
+		(at 73.66 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "079eb2df-9079-582a-85de-2379bd8ca51e")
+	)
+	(junction
 		(at 121.92 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0042b58-7108-56a1-8135-05f712af00c1")
+	)
+	(junction
+		(at 129.54 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d775a6a-8a3a-5d7c-91ab-32970edd7734")
 	)
 	(junction
 		(at 142.24 58.42)
