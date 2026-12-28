@@ -1647,7 +1647,7 @@
 			)
 		)
 	)
-	(text "Worst case is ringing: about 0.5 A at 5 V, which is roughly 0.9 A from a nearly empty cell. The LilyGO's battery protection trips at 4.6 A.\nR201 keeps the booster off while the ESP32 starts or sleeps. The module turns itself on if its EN pin is left open.\nIn a call the phone line draws about 0.3 A at 5 V."
+	(text "Worst case is ringing: about 0.5 A at 5 V, which is roughly 0.9 A from a nearly empty cell. Fuse F101 on sheet 2 is 2 A; the LilyGO's own protection trips at 4.6 A.\nR201 keeps the booster off while the ESP32 starts or sleeps. The module turns itself on if its EN pin is left open.\nIn a call the phone line draws about 0.3 A at 5 V."
 		(exclude_from_sim no)
 		(at 17.78 91.44 0)
 		(effects
@@ -1657,7 +1657,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "7bf10c3d-e0be-5d6a-a6d0-6bb876873456")
+		(uuid "52aef5dd-3853-5fb3-8e9b-6da1398c8983")
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")

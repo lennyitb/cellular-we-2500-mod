@@ -3,6 +3,9 @@
 A KiCad 10 schematic for turning a stock Western Electric 2500 into a cell phone. Open `cellular-2500.kicad_pro`, or read
 [cellular-2500-schematic.pdf](cellular-2500-schematic.pdf). It is a draft: no firmware, nothing built or simulated.
 
+**This phone cannot reach 911** unless the server's calling provider supports it, and it is dead when the battery, the LTE
+signal or the server is down. Keep another phone for emergencies.
+
 It is meant to be built by hand on protoboard. Every part is a ready-made module or has wire leads.
 
 | Sheet | What is on it |
@@ -23,6 +26,11 @@ It is meant to be built by hand on protoboard. Every part is a ready-made module
   the top, row L (header J1) is on the left from the component side but on the right from the cell holder side. Go by the
   printed pin names, and check `BAT`, `GND` and `VBUS` with a meter before connecting anything.
 - **One 18650 goes in the LilyGO's own holder.** The LilyGO charges it at up to 0.5 A and protects it.
+  Use a genuine cell from a known maker, rated for 3 A or more. Cells with their own protection circuit are a few
+  millimeters longer and may not fit.
+- **Fuse F101 (2 A) goes at the LilyGO end of the `BAT` wire**, so the wire and the protoboard are both behind it. Diode D101
+  blows the fuse if the cell is put in backward. That is there to prevent a fire: the boosters may still be damaged, and
+  whether the LilyGO board itself survives a backward cell is unknown.
 - **Rear USB-C** is a ready-made USB-C panel extension cable from the old RJ11 hole to the socket marked ESP-USB. It must carry
   data as well as power. It charges the phone and programs the ESP32.
 - **The protoboard** holds sheets 3 to 5. Keep `TIP` and `RING` apart from everything else: they reach 72 V while ringing.
@@ -88,6 +96,8 @@ guard's T screw). The b-c contact still hangs up the line by itself. `HOOK` then
 - Run the I2S port as a slave. The PCM1808 module's crystal is the clock for everything, so set `SOUND_EN` high first.
 - Before deep sleep, set the wake-up on `HOOK` to the opposite of its present level, so a handset left off the hook doesn't
   keep waking the ESP32. After waking, confirm with `SLIC_SHK`: a broken `HOOK` wire also reads as lifted.
+- Run a hardware watchdog whenever `SLIC_RM` is high, and limit each ring burst to 2 seconds. If the ESP32 crashes while
+  ringing, the reset releases the pin and R302 pulls it low.
 - While a booster is off, hold the output pins going to that part low.
 - Shut down at about 3.2 V. The LilyGO's protection only acts at about 2.4 V, as a last resort.
 
@@ -96,8 +106,11 @@ guard's T screw). The b-c contact still hangs up the line by itself. `HOOK` then
 - **PCM1808 modules differ between sellers.** Set the solder bridges to master mode, 48 kHz, I2S format. Some ship set to
   96 kHz. Pin labels vary too.
 - **Check the hook switch leads with a meter** before connecting J101, as described above. Phones get rewired over the years.
+- **Keep the phone's network block.** This schematic depends on it. Without it, the keypad and handset need their own circuit,
+  which isn't designed. Never wire the handset straight to `TIP` and `RING`: they reach 72 V.
 - **Both boosters put out 5.2 V**, not 5.0 V. That is within the limits of everything they feed.
 - **Nothing senses the battery's temperature.** The LilyGO's charger has an input for a sensor, but LilyGO tied it off.
+  Don't charge the phone below 0 °C (32 °F) or above 45 °C (113 °F), such as in a parked car.
 - **LilyGO's schematic is titled T-A7670X-S3-Standard.** LilyGO's page for the T-SIM7670G Standard links to it, and the photo
   of that board shows the same name on the circuit board.
 - **Unknown:** how the Ag1171 behaves with a stock 2500, and the LilyGO board's standby current, which LilyGO doesn't publish.

@@ -4957,7 +4957,7 @@
 		)
 		(uuid "612e538d-264b-57fe-ae12-860c20656dd9")
 	)
-	(text "SLIC_FR   swaps TIP and RING. High is normal. Toggled 20 times a second, it rings the bell.\nSLIC_RM   high only while ringing, never more than a third of the time.\nPD (pin 14) stays unconnected. It must never be driven high. 5V_EN turns the whole AG1171 off instead."
+	(text "SLIC_FR   swaps TIP and RING. High is normal. Toggled 20 times a second, it rings the bell.\nSLIC_RM   high only while ringing, never more than a third of the time.\n                R302 holds it low if the ESP32 resets. Use a watchdog so a crash can't leave it high.\nPD (pin 14) stays unconnected. It must never be driven high. 5V_EN turns the whole AG1171 off instead."
 		(exclude_from_sim no)
 		(at 17.78 213.36 0)
 		(effects
@@ -4967,7 +4967,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "5901e6d0-1f38-54be-85af-899f8a269fa2")
+		(uuid "b72b1133-6476-5abe-ac35-df552be331d0")
 	)
 	(text "SLIC_SHK   high when the handset is lifted. Ignore\nchanges shorter than 10 ms, and everything for\n50 ms after the AG1171 is turned on."
 		(exclude_from_sim no)
