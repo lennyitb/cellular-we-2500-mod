@@ -402,7 +402,7 @@
     ],
     [
       "f351e917-f3f4-5cb6-8d36-c5359722f036",
-      "3. Battery and 5 V"
+      "3. Two 5 V supplies"
     ],
     [
       "7b4365fd-bbb1-5334-b321-5ac7b2bd1deb",
@@ -413,12 +413,8 @@
       "5. Sound"
     ],
     [
-      "e58d8124-3862-56d0-ba7a-ac00dd3b86b1",
-      "6. Rear USB-C"
-    ],
-    [
       "02ed387d-c1d9-5f9b-85d2-723264790eb2",
-      "7. LED bar (optional)"
+      "6. LED bar (optional)"
     ]
   ],
   "board": {}

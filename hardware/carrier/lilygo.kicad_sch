@@ -9,7 +9,7 @@
 		(date "2026-12-28")
 		(rev "A (draft)")
 		(company "Western Electric 2500 cell phone")
-		(comment 1 "The computer and the cell radio")
+		(comment 1 "The computer, the cell radio and the battery")
 	)
 	(lib_symbols
 		(symbol "cellular-2500:LilyGO_T-SIM7670G-S3-Standard"
@@ -37,7 +37,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "cellular-2500:LilyGO_T-SIM7670G-S3-Standard"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -1499,7 +1499,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1519,7 +1519,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
+			(property "Value" "Screw_Terminal_01x02"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1551,7 +1551,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1562,7 +1562,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "connector"
+			(property "ki_keywords" "screw terminal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1573,7 +1573,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "TerminalBlock*:*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1584,7 +1584,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Screw_Terminal_01x02_1_1"
 				(rectangle
 					(start -1.27 1.27)
 					(end 1.27 -3.81)
@@ -1596,9 +1596,11 @@
 						(type background)
 					)
 				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302)
+						(xy 0.3302 -0.508)
+					)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -1607,9 +1609,59 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098)
+						(xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508)
+						(xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032)
+						(xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -1831,7 +1883,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "cellular-2500:LilyGO_T-SIM7670G-S3-Standard"
+		(property "Footprint" ""
 			(at 203.2 109.22 0)
 			(hide yes)
 			(effects
@@ -1994,6 +2046,16 @@
 		)
 		(uuid "8e25100c-813e-599f-adad-1dc03239a0d6")
 	)
+	(label "VBUS_SNS"
+		(at 154.94 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffd8f869-9128-597b-a0ca-73d8b43ae897")
+	)
 	(hierarchical_label "SLIC_RM"
 		(shape output)
 		(at 154.94 101.6 180)
@@ -2004,105 +2066,6 @@
 			(justify right)
 		)
 		(uuid "bf9a2189-20fd-58fa-ba28-6014d7453e13")
-	)
-	(hierarchical_label "SLIC_SLEEP"
-		(shape output)
-		(at 251.46 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6071329d-9f47-53e9-8486-c083938e1f12")
-	)
-	(hierarchical_label "CHG_OFF"
-		(shape output)
-		(at 154.94 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0e66017b-825b-50f0-9a1f-fd784f151102")
-	)
-	(hierarchical_label "VBUS_SNS"
-		(shape input)
-		(at 251.46 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2e1be33c-0d2e-564c-9586-d1b1a2526ac0")
-	)
-	(hierarchical_label "I2S_MCLK"
-		(shape output)
-		(at 251.46 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5c5e67e8-da20-50b5-a922-3d6f79beb4ad")
-	)
-	(hierarchical_label "I2S_BCLK"
-		(shape output)
-		(at 251.46 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5b5a3ed9-8ce7-567f-b619-2392554a0185")
-	)
-	(hierarchical_label "I2S_LRCK"
-		(shape output)
-		(at 251.46 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4ac76cb6-f02e-5bc3-95f8-5688c7498ab7")
-	)
-	(hierarchical_label "I2S_TO_CODEC"
-		(shape output)
-		(at 251.46 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "179263e8-78d5-5f8e-9590-3bbf78122c4a")
-	)
-	(hierarchical_label "I2S_FROM_CODEC"
-		(shape input)
-		(at 251.46 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "71666eef-3561-59bb-a61f-7118abb672e5")
-	)
-	(hierarchical_label "5V_EN"
-		(shape output)
-		(at 251.46 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d27ba26a-c25c-5ae6-bd26-1757c3fb1cbe")
 	)
 	(label "SCL"
 		(at 251.46 91.44 0)
@@ -2124,6 +2087,39 @@
 		)
 		(uuid "e1cb42db-45a8-5db6-bc4a-00cda728e295")
 	)
+	(hierarchical_label "SOUND_EN"
+		(shape output)
+		(at 251.46 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b904208d-4ff7-5624-ba67-3ceccc87d762")
+	)
+	(hierarchical_label "I2S_BCLK"
+		(shape input)
+		(at 251.46 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b5a3ed9-8ce7-567f-b619-2392554a0185")
+	)
+	(hierarchical_label "I2S_LRCK"
+		(shape input)
+		(at 251.46 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4ac76cb6-f02e-5bc3-95f8-5688c7498ab7")
+	)
 	(label "HOOK"
 		(at 251.46 121.92 0)
 		(effects
@@ -2134,15 +2130,38 @@
 		)
 		(uuid "3b9d7235-d70d-5b78-83d3-a07580f3f5e6")
 	)
-	(label "BATT_TEMP"
-		(at 154.94 96.52 180)
+	(hierarchical_label "I2S_TO_DAC"
+		(shape output)
+		(at 251.46 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left)
 		)
-		(uuid "8aff8e57-7ab7-54a5-9a19-d87c705fb8f8")
+		(uuid "64830dc7-e288-577a-bf70-13779f33ead0")
+	)
+	(hierarchical_label "I2S_FROM_ADC"
+		(shape input)
+		(at 251.46 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d8b3bc1-a407-5b15-83f9-fa73bdeeee94")
+	)
+	(hierarchical_label "5V_EN"
+		(shape output)
+		(at 251.46 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d27ba26a-c25c-5ae6-bd26-1757c3fb1cbe")
 	)
 	(symbol
 		(lib_id "power:VBUS")
@@ -2480,65 +2499,13 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 271.78 77.47 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "adb8a70c-a474-596f-bad2-ed65dcbe7e41")
-		(property "Reference" "#PWR108"
-			(at 271.78 72.39 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 271.78 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 271.78 77.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 77.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87a01d82-1257-505a-b945-ccc223552ee4")
-		)
-		(instances
-			(project "cellular-2500"
-				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "#PWR108")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(no_connect
 		(at 167.64 81.28)
 		(uuid "a769886b-920a-5a55-83a6-dd9c5701c7bd")
+	)
+	(no_connect
+		(at 167.64 106.68)
+		(uuid "ec49bc0e-e3fb-50fa-a0f3-ab712bc07e0a")
 	)
 	(no_connect
 		(at 167.64 111.76)
@@ -2569,12 +2536,24 @@
 		(uuid "1f14c8f8-8848-5137-8773-314ef03464c7")
 	)
 	(no_connect
+		(at 238.76 71.12)
+		(uuid "0f010d82-ad3d-5404-b5a6-0897dd855416")
+	)
+	(no_connect
+		(at 238.76 76.2)
+		(uuid "9a05c274-ba92-5bc3-844d-88b4c6f6ba74")
+	)
+	(no_connect
+		(at 238.76 81.28)
+		(uuid "7e3e9a03-a29e-5a5e-9f42-b50a1cff470e")
+	)
+	(no_connect
 		(at 238.76 101.6)
 		(uuid "8bdfe09a-69ec-51fd-a59f-fbadf356702c")
 	)
-	(text "Pins L1 to L16 are header J1 and R1 to R16 are header J2 on LilyGO's schematic,\nseen from the component side with the ESP32 antenna at the top. The cell radio is\nalready wired to the ESP32 inside the board, so none of its pins are needed here."
+	(text "This board stands by itself, because its cell holder is on the underside. Solder the pins\non the top side and run a short cable (10 to 15 cm) to the protoboard. Use thicker wire\nfor BAT and GND. L1 to L16 are header J1 and R1 to R16 are header J2, seen from the\ncomponent side with the ESP32 antenna at the top."
 		(exclude_from_sim no)
-		(at 124.46 172.72 0)
+		(at 124.46 167.64 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -2582,7 +2561,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "ccee6eed-cf31-5321-8acb-9e49c5fed70b")
+		(uuid "4a59e3e3-5f82-5fe8-b502-522d31b7cb3c")
 	)
 	(rectangle
 		(start 12.7 25.4)
@@ -2595,9 +2574,9 @@
 		(fill
 			(type none)
 		)
-		(uuid "e5493bb6-1252-56e8-97a0-b32522eb09c4")
+		(uuid "1af7b11d-46a8-5917-8b06-4b684af4ff67")
 	)
-	(text "Battery temperature"
+	(text "Is the charger plugged in?"
 		(exclude_from_sim no)
 		(at 14.605 26.924 0)
 		(effects
@@ -2608,19 +2587,19 @@
 			)
 			(justify left top)
 		)
-		(uuid "422227e9-6bc1-5728-a290-59a1134fcac5")
+		(uuid "6fb178e8-296c-5dc5-a9f6-23668a1b8b42")
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 45.72 38.1 0)
+		(lib_id "power:VBUS")
+		(at 35.56 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "0c6c00b0-4756-5b5e-b8ca-9c7d79cf0eb0")
-		(property "Reference" "#PWR109"
-			(at 45.72 33.02 0)
+		(uuid "adb8a70c-a474-596f-bad2-ed65dcbe7e41")
+		(property "Reference" "#PWR108"
+			(at 35.56 35.56 0)
 			(hide yes)
 			(effects
 				(font
@@ -2628,8 +2607,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 45.72 33.02 0)
+		(property "Value" "VBUS"
+			(at 35.56 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2637,7 +2616,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 38.1 0)
+			(at 35.56 40.64 0)
 			(hide yes)
 			(effects
 				(font
@@ -2646,7 +2625,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 38.1 0)
+			(at 35.56 40.64 0)
 			(hide yes)
 			(effects
 				(font
@@ -2655,12 +2634,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "064e7f2f-9123-50b4-ab2a-2533ad6883f1")
+			(uuid "87a01d82-1257-505a-b945-ccc223552ee4")
 		)
 		(instances
 			(project "cellular-2500"
 				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "#PWR109")
+					(reference "#PWR108")
 					(unit 1)
 				)
 			)
@@ -2668,7 +2647,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 45.72 45.72 0)
+		(at 35.56 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2676,7 +2655,7 @@
 		(dnp no)
 		(uuid "99d24a71-3ca3-543d-b54c-e559261c9dc2")
 		(property "Reference" "R101"
-			(at 48.514 44.45 0)
+			(at 38.354 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2684,8 +2663,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 48.514 46.99 0)
+		(property "Value" "100k"
+			(at 38.354 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2693,8 +2672,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 45.72 45.72 0)
+		(property "Footprint" ""
+			(at 35.56 49.53 0)
 			(hide yes)
 			(effects
 				(font
@@ -2703,34 +2682,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25744"
-			(at 45.72 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 45.72 45.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1002TCE"
-			(at 45.72 45.72 0)
+			(at 35.56 49.53 0)
 			(hide yes)
 			(effects
 				(font
@@ -2753,20 +2705,9 @@
 			)
 		)
 	)
-	(hierarchical_label "BATT_NTC"
-		(shape input)
-		(at 33.02 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d70979a1-4306-5f24-ada3-2ca170b1a21f")
-	)
 	(symbol
 		(lib_id "Device:R")
-		(at 58.42 55.88 90)
+		(at 35.56 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2774,23 +2715,25 @@
 		(dnp no)
 		(uuid "a1f3844b-0020-5ef4-9b3c-3881ee954b5b")
 		(property "Reference" "R102"
-			(at 58.42 52.578 90)
+			(at 38.354 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 58.42 59.182 90)
+		(property "Value" "100k"
+			(at 38.354 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 58.42 55.88 90)
+		(property "Footprint" ""
+			(at 35.56 71.12 0)
 			(hide yes)
 			(effects
 				(font
@@ -2799,34 +2742,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 55.88 90)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 58.42 55.88 90)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 58.42 55.88 90)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1001TCE"
-			(at 58.42 55.88 90)
+			(at 35.56 71.12 0)
 			(hide yes)
 			(effects
 				(font
@@ -2849,45 +2765,34 @@
 			)
 		)
 	)
-	(label "BATT_TEMP"
-		(at 83.82 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8f84d105-d88c-5856-b53d-914fb442e06a")
-	)
 	(symbol
-		(lib_id "Device:C")
-		(at 71.12 63.5 0)
+		(lib_id "power:GND")
+		(at 35.56 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "c581c7ac-70bf-5e27-b6ec-acdab21f9d2f")
-		(property "Reference" "C101"
-			(at 73.914 62.23 0)
+		(uuid "e84077a8-179a-58d1-9e30-2ffc4de51fe0")
+		(property "Reference" "#PWR111"
+			(at 35.56 85.09 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 73.914 64.77 0)
+		(property "Value" "GND"
+			(at 35.56 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 71.12 63.5 0)
+		(property "Footprint" ""
+			(at 35.56 80.01 0)
 			(hide yes)
 			(effects
 				(font
@@ -2896,7 +2801,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 63.5 0)
+			(at 35.56 80.01 0)
 			(hide yes)
 			(effects
 				(font
@@ -2904,8 +2809,57 @@
 				)
 			)
 		)
-		(property "LCSC" "C307331"
-			(at 71.12 63.5 0)
+		(pin "1"
+			(uuid "8f2c188a-a737-5be1-a8d7-150780514c3a")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
+					(reference "#PWR111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "VBUS_SNS"
+		(at 68.58 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8299353e-e9e6-549f-b2b4-5bf7c023a34a")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 55.88 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c581c7ac-70bf-5e27-b6ec-acdab21f9d2f")
+		(property "Reference" "C101"
+			(at 58.674 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 58.674 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 71.12 0)
 			(hide yes)
 			(effects
 				(font
@@ -2913,17 +2867,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 71.12 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 71.12 63.5 0)
+		(property "Datasheet" ""
+			(at 55.88 71.12 0)
 			(hide yes)
 			(effects
 				(font
@@ -2948,7 +2893,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 71.12 69.85 0)
+		(at 55.88 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -2956,7 +2901,7 @@
 		(dnp no)
 		(uuid "38c35c43-9ece-5c4c-8348-62837d867e0b")
 		(property "Reference" "#PWR113"
-			(at 71.12 74.93 0)
+			(at 55.88 85.09 0)
 			(hide yes)
 			(effects
 				(font
@@ -2965,7 +2910,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 71.12 74.93 0)
+			(at 55.88 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2973,7 +2918,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 69.85 0)
+			(at 55.88 80.01 0)
 			(hide yes)
 			(effects
 				(font
@@ -2982,7 +2927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 69.85 0)
+			(at 55.88 80.01 0)
 			(hide yes)
 			(effects
 				(font
@@ -3002,18 +2947,6 @@
 			)
 		)
 	)
-	(text "The sensor on sheet 3 pulls this voltage down as the cells\nwarm up: about 1.65 V at 25 C and 1.1 V at 45 C. A reading\nnear 0 V or 3.3 V means its wiring has failed."
-		(exclude_from_sim no)
-		(at 17.78 80.01 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-				(color 60 80 130 1)
-			)
-			(justify left top)
-		)
-		(uuid "51db44d2-af36-5dd2-9adf-92f5abecc14b")
-	)
 	(rectangle
 		(start 12.7 104.14)
 		(end 111.76 190.5)
@@ -3025,9 +2958,9 @@
 		(fill
 			(type none)
 		)
-		(uuid "6bff400f-ef4a-5820-a43b-c5fde0f82360")
+		(uuid "eeefb7a4-7c67-5df3-8fba-f7558bc168ac")
 	)
-	(text "Handset switch (optional)"
+	(text "Spare hook switch contact (recommended)"
 		(exclude_from_sim no)
 		(at 14.605 105.664 0)
 		(effects
@@ -3038,7 +2971,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "5167e856-738b-5845-bd9f-53bec0dffb0c")
+		(uuid "75a4389c-8660-51e6-9a9b-e39c8fd4ff88")
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -3123,7 +3056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" ""
 			(at 55.88 125.73 0)
 			(hide yes)
 			(effects
@@ -3133,33 +3066,6 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 125.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 55.88 125.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 55.88 125.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1003TCE"
 			(at 55.88 125.73 0)
 			(hide yes)
 			(effects
@@ -3184,7 +3090,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
+		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 22.86 137.16 0)
 		(mirror y)
 		(unit 1)
@@ -3194,7 +3100,7 @@
 		(dnp no)
 		(uuid "92464eca-cdbb-5f62-b40c-ebc536b914e5")
 		(property "Reference" "J101"
-			(at 17.78 125.73 0)
+			(at 17.78 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3202,8 +3108,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Spare switch contact"
-			(at 17.78 128.524 0)
+		(property "Value" "Spare contact"
+			(at 17.78 131.064 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3211,7 +3117,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+		(property "Footprint" ""
 			(at 22.86 137.16 0)
 			(hide yes)
 			(effects
@@ -3221,33 +3127,6 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C131337"
-			(at 22.86 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JST"
-			(at 22.86 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "B2B-PH-K-S"
 			(at 22.86 137.16 0)
 			(hide yes)
 			(effects
@@ -3296,7 +3175,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" ""
 			(at 40.64 137.16 90)
 			(hide yes)
 			(effects
@@ -3306,33 +3185,6 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 137.16 90)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 40.64 137.16 90)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 40.64 137.16 90)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF1001TCE"
 			(at 40.64 137.16 90)
 			(hide yes)
 			(effects
@@ -3449,7 +3301,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" ""
 			(at 66.04 143.51 0)
 			(hide yes)
 			(effects
@@ -3459,33 +3311,6 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C307331"
-			(at 66.04 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 66.04 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
 			(at 66.04 143.51 0)
 			(hide yes)
 			(effects
@@ -3565,7 +3390,7 @@
 			)
 		)
 	)
-	(text "A contact that moves with the hook switch but is not\nconnected to the phone's own wiring. It wakes the\nESP32 when the handset is lifted, so the AG1171 can\nstay off and the battery lasts longer. Without it, the\nAG1171 has to be woken again and again to look."
+	(text "A contact that moves with the hook switch but is not\nconnected to the phone's own wiring. It wakes the ESP32\nwhen the handset is lifted, so the AG1171 can stay off.\nA small lever switch works if the phone has no spare\ncontact. Without one, the ESP32 has to turn the AG1171\non about once a second to look."
 		(exclude_from_sim no)
 		(at 17.78 158.75 0)
 		(effects
@@ -3575,11 +3400,11 @@
 			)
 			(justify left top)
 		)
-		(uuid "bd8ead42-609d-5044-86dc-d9f7daa06ef6")
+		(uuid "bfe8f59f-ba07-5c91-ae80-315485c1f874")
 	)
 	(rectangle
 		(start 294.64 25.4)
-		(end 406.4 83.82)
+		(end 406.4 190.5)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -3588,9 +3413,9 @@
 		(fill
 			(type none)
 		)
-		(uuid "940579ae-3df6-5b78-b387-370249ddf50c")
+		(uuid "8c165d4e-b0fb-5c12-a446-42c3667a6a3b")
 	)
-	(text "Control bus pull-ups"
+	(text "Battery and rear USB-C"
 		(exclude_from_sim no)
 		(at 296.545 26.924 0)
 		(effects
@@ -3601,341 +3426,23 @@
 			)
 			(justify left top)
 		)
-		(uuid "1016dca4-000e-5ab4-a2ba-20117c888fd3")
+		(uuid "eef724bb-28f6-5bf8-9b77-747f60958423")
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 325.12 50.8 0)
-		(unit 1)
+	(text "Battery: one 18650 in the LilyGO's own holder.\nThe LilyGO charges it and protects it."
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e273fb23-2937-5f1c-ab6d-da923029b127")
-		(property "Reference" "R105"
-			(at 327.914 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 327.914 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 325.12 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25900"
-			(at 325.12 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 325.12 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF4701TCE"
-			(at 325.12 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b74fd3b9-877f-5176-afce-597e838eced2")
-		)
-		(pin "2"
-			(uuid "f38b9a26-efb1-59c0-a424-6f913dde46da")
-		)
-		(instances
-			(project "cellular-2500"
-				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "R105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "SCL"
-		(at 330.2 63.5 0)
+		(at 299.72 36.83 0)
 		(effects
 			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1ec6fcf4-946e-53aa-b3e3-86235cf00742")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 350.52 50.8 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0aea5601-8ec2-5335-9095-2d1b5db9e212")
-		(property "Reference" "R106"
-			(at 353.314 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 353.314 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 350.52 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 350.52 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25900"
-			(at 350.52 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 350.52 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF4701TCE"
-			(at 350.52 50.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d174cb53-6bd1-586b-b2cc-8c194b6e707a")
-		)
-		(pin "2"
-			(uuid "3b5f4e77-d2e0-523d-b272-683ffb1a4fc7")
-		)
-		(instances
-			(project "cellular-2500"
-				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "R106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "SDA"
-		(at 355.6 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b7376f87-279f-5251-be99-b77a5098add3")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 337.82 39.37 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "a0ad3359-0930-5292-afaf-205ee77c2c16")
-		(property "Reference" "#PWR123"
-			(at 337.82 34.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 337.82 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 337.82 39.37 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 337.82 39.37 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9123bd46-12c2-5a54-8819-35bb0f7abfd0")
-		)
-		(instances
-			(project "cellular-2500"
-				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "#PWR123")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "The LilyGO has 10k here already."
-		(exclude_from_sim no)
-		(at 302.26 72.39 0)
-		(effects
-			(font
-				(size 1.4 1.4)
+				(size 1.5 1.5)
 				(color 60 80 130 1)
 			)
 			(justify left top)
 		)
-		(uuid "dcebf6e8-6d9f-5e0d-acb2-8ba4157a9a88")
+		(uuid "00da2bb1-7fb3-5db0-85dd-6ffce1a0ad43")
 	)
-	(hierarchical_label "SCL"
-		(shape bidirectional)
-		(at 381 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9550ac57-51b2-5d1a-9402-b9b8da9866e9")
-	)
-	(label "SCL"
-		(at 375.92 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eb8d1430-f3d9-5cbf-821c-996009016063")
-	)
-	(hierarchical_label "SDA"
-		(shape bidirectional)
-		(at 381 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "541ec24f-11bf-593d-8900-94ff025bf55a")
-	)
-	(label "SDA"
-		(at 375.92 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b1e193e8-fa5f-5a89-8620-1982f0ea15bb")
-	)
-	(rectangle
-		(start 294.64 91.44)
-		(end 406.4 190.5)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 90 110 150 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a8d56ca2-f185-515a-b3f1-4fdea904b946")
-	)
-	(text "Setting up the LilyGO board"
+	(text "Check + and - before inserting the cell.\nThe boosters are wired straight to it."
 		(exclude_from_sim no)
-		(at 296.545 92.964 0)
-		(effects
-			(font
-				(size 2 2)
-				(bold yes)
-				(color 90 110 150 1)
-			)
-			(justify left top)
-		)
-		(uuid "f00ae005-ad38-5bbc-a6a6-3740acda0a94")
-	)
-	(text "Leave its own cell holder EMPTY. Both cells\nconnect on sheet 3 instead."
-		(exclude_from_sim no)
-		(at 299.72 100.33 0)
+		(at 299.72 48.26 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -3944,11 +3451,11 @@
 			)
 			(justify left top)
 		)
-		(uuid "38736452-6372-57ee-a78d-3705f896cfc5")
+		(uuid "a04d98ce-2ee7-55f0-85a1-81a8fc3b1b25")
 	)
-	(text "Set its slide switch to ON.\n\nPut the SIM in before turning it on.\n\nThe LTE antenna goes on the connector\nmarked LTE, not GNSS.\n\nAfter fitting cells, plug in USB once.\nThe battery protection starts up locked.\n\nLeave IO1 and IO41 alone. They are tied to\nthe camera supply, which is off."
+	(text "Rear USB-C: a ready-made USB-C panel\nextension cable goes from the old RJ11 hole\nto the LilyGO socket marked ESP-USB. It\ncharges the phone and programs the ESP32.\nThe cable must carry data, not only power.\n\nA full charge takes about 8 hours at 0.5 A.\n\nSet the slide switch to ON. It does not turn\noff the boosters: 5V_EN and SOUND_EN do.\n\nPut the SIM in before turning it on.\n\nThe LTE antenna goes on the connector\nmarked LTE, not GNSS.\n\nAfter fitting a cell, plug in USB once.\nThe battery protection starts up locked.\n\nLeave IO1 and IO41 alone. They are tied to\nthe camera supply, which is off."
 		(exclude_from_sim no)
-		(at 299.72 114.3 0)
+		(at 299.72 60.96 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -3956,7 +3463,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "2178c92a-c400-597d-80b6-b9d9053c7da1")
+		(uuid "1a3b8817-6609-58f7-9ea3-9f7f1d5ff0c0")
 	)
 	(rectangle
 		(start 12.7 198.12)
@@ -3986,15 +3493,15 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 30.48 220.98 0)
+		(at 25.4 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "97ee8848-f6cc-5ada-84b6-806c4e055d42")
-		(property "Reference" "#FLG124"
-			(at 30.48 215.9 0)
+		(uuid "87f03435-213c-5455-a4c4-008bb7328817")
+		(property "Reference" "#FLG121"
+			(at 25.4 215.9 0)
 			(hide yes)
 			(effects
 				(font
@@ -4003,7 +3510,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 30.48 215.9 0)
+			(at 25.4 215.9 0)
 			(hide yes)
 			(effects
 				(font
@@ -4012,7 +3519,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 220.98 0)
+			(at 25.4 220.98 0)
 			(hide yes)
 			(effects
 				(font
@@ -4021,7 +3528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 220.98 0)
+			(at 25.4 220.98 0)
 			(hide yes)
 			(effects
 				(font
@@ -4030,12 +3537,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b263492-e5ab-515c-af65-74cf6bb588d5")
+			(uuid "4cbc1ab2-63f4-525a-81ee-bd35785ec4b2")
 		)
 		(instances
 			(project "cellular-2500"
 				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "#FLG124")
+					(reference "#FLG121")
 					(unit 1)
 				)
 			)
@@ -4043,15 +3550,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 30.48 226.06 0)
+		(at 25.4 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "0d6ad25b-c6cf-5666-9189-6799e83f63bb")
-		(property "Reference" "#PWR125"
-			(at 30.48 231.14 0)
+		(uuid "b8006a7d-23ab-5678-aa91-16ce661b0fb9")
+		(property "Reference" "#PWR122"
+			(at 25.4 231.14 0)
 			(hide yes)
 			(effects
 				(font
@@ -4060,7 +3567,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 30.48 231.14 0)
+			(at 25.4 231.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4068,7 +3575,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 226.06 0)
+			(at 25.4 226.06 0)
 			(hide yes)
 			(effects
 				(font
@@ -4077,7 +3584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 226.06 0)
+			(at 25.4 226.06 0)
 			(hide yes)
 			(effects
 				(font
@@ -4086,12 +3593,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5edcdca1-3a00-50b7-b6d2-3f5c8abf3844")
+			(uuid "f713ca70-afff-5b54-b9e0-cf0018b83bd4")
 		)
 		(instances
 			(project "cellular-2500"
 				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "#PWR125")
+					(reference "#PWR122")
 					(unit 1)
 				)
 			)
@@ -4099,15 +3606,15 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 60.96 220.98 0)
+		(at 50.8 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "5db88484-e349-5b65-bd2e-20277b896c92")
-		(property "Reference" "#FLG126"
-			(at 60.96 215.9 0)
+		(uuid "994bc5f9-a9fc-5eae-bc5a-a354fe2fc9b4")
+		(property "Reference" "#FLG123"
+			(at 50.8 215.9 0)
 			(hide yes)
 			(effects
 				(font
@@ -4116,6 +3623,54 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
+			(at 50.8 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 220.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 220.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7c67c81-dabd-53fb-9a66-5c6f4fd4f5c6")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
+					(reference "#FLG123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 60.96 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d27bc336-ee4f-5c99-8def-26b265be55c5")
+		(property "Reference" "#PWR124"
 			(at 60.96 215.9 0)
 			(hide yes)
 			(effects
@@ -4124,6 +3679,14 @@
 				)
 			)
 		)
+		(property "Value" "VBUS"
+			(at 60.96 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" ""
 			(at 60.96 220.98 0)
 			(hide yes)
@@ -4143,12 +3706,69 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c2faf5a-c193-5435-9e4d-c1cad0a441db")
+			(uuid "fd948391-2ad2-5872-9b16-86f113ce8aed")
 		)
 		(instances
 			(project "cellular-2500"
 				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "#FLG126")
+					(reference "#PWR124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 78.74 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1efd29e-72ba-59a9-b48b-752593155089")
+		(property "Reference" "#FLG125"
+			(at 78.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 78.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 220.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 220.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e885db86-26e5-5dee-9ba7-c39854a282fe")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
+					(reference "#FLG125")
 					(unit 1)
 				)
 			)
@@ -4156,15 +3776,15 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 71.12 220.98 0)
+		(at 88.9 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "0421515d-80bc-570a-97a1-4d9b323abd6b")
-		(property "Reference" "#PWR127"
-			(at 71.12 215.9 0)
+		(uuid "6e0560ec-cae8-55c3-9485-eef04e969bd3")
+		(property "Reference" "#PWR126"
+			(at 88.9 215.9 0)
 			(hide yes)
 			(effects
 				(font
@@ -4173,7 +3793,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 71.12 215.9 0)
+			(at 88.9 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4181,7 +3801,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 220.98 0)
+			(at 88.9 220.98 0)
 			(hide yes)
 			(effects
 				(font
@@ -4190,7 +3810,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 220.98 0)
+			(at 88.9 220.98 0)
 			(hide yes)
 			(effects
 				(font
@@ -4199,12 +3819,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "03025881-8a99-5211-992c-5958dfb90586")
+			(uuid "192373be-6cd9-576d-9f0c-314044a6ea7a")
 		)
 		(instances
 			(project "cellular-2500"
 				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/04506e0f-83d3-5ccc-859b-a017c1752079"
-					(reference "#PWR127")
+					(reference "#PWR126")
 					(unit 1)
 				)
 			)
@@ -4221,9 +3841,9 @@
 		(fill
 			(type none)
 		)
-		(uuid "7bdb9298-f988-50f3-a2f4-6527594c2680")
+		(uuid "7ae04456-1291-584a-a693-30166b41ab4e")
 	)
-	(text "Pins still free"
+	(text "Control bus and free pins"
 		(exclude_from_sim no)
 		(at 121.285 199.644 0)
 		(effects
@@ -4234,9 +3854,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "9536f872-652b-52f7-adde-92304dec3974")
+		(uuid "166bf670-9079-5cc5-8300-75dddf6bae62")
 	)
-	(text "IO11, IO12, IO13: the microSD slot, useful for recordings.\nIO0, IO17, IO45, IO48: used on the LilyGO board, best left alone."
+	(text "IO35: free. IO43, IO44: a spare serial port. IO11, IO12, IO13: the microSD slot, useful for recordings.\nIO0, IO17, IO45, IO48: used on the LilyGO board, best left alone.\nSCL and SDA have their pull-ups on the LilyGO board and reach the LED bar through its Qwiic socket."
 		(exclude_from_sim no)
 		(at 124.46 209.55 0)
 		(effects
@@ -4246,7 +3866,60 @@
 			)
 			(justify left top)
 		)
-		(uuid "482700f7-f343-566c-85ce-f857c4a39a73")
+		(uuid "7ef0ae45-df64-5c22-b1ea-69609b8fe42e")
+	)
+	(label "SCL"
+		(at 132.08 228.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "60b431c4-ea3a-5bf2-a62d-5a813afc0086")
+	)
+	(hierarchical_label "SCL"
+		(shape bidirectional)
+		(at 142.24 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e2faa52-91e9-5904-820c-7628a44f2a3d")
+	)
+	(label "SDA"
+		(at 132.08 236.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ab30035c-a20d-5edd-bd07-4dea6a0fabd1")
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 142.24 236.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d2ce2641-1ed2-5371-a4cd-b8a5b6106bbe")
+	)
+	(wire
+		(pts
+			(xy 25.4 220.98)
+			(xy 25.4 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64e7f4bc-6baa-5da4-8d6f-a144ea945f63")
 	)
 	(wire
 		(pts
@@ -4272,17 +3945,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 220.98)
-			(xy 30.48 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a78a2f31-1287-5009-af13-b20094a6b677")
-	)
-	(wire
-		(pts
 			(xy 31.75 139.7)
 			(xy 31.75 148.59)
 		)
@@ -4294,14 +3956,58 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 55.88)
-			(xy 45.72 55.88)
+			(xy 35.56 40.64)
+			(xy 35.56 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d2939d0c-1951-517d-b1d9-393d0f5852cf")
+		(uuid "c068c092-e315-5ca9-bb68-21551a090da7")
+	)
+	(wire
+		(pts
+			(xy 35.56 53.34)
+			(xy 35.56 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e4c61f6-f7c9-573a-b6fa-c621b55f8c54")
+	)
+	(wire
+		(pts
+			(xy 35.56 60.96)
+			(xy 35.56 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d6edcf-a0c0-51b2-a548-fb6eadd37ddf")
+	)
+	(wire
+		(pts
+			(xy 35.56 60.96)
+			(xy 55.88 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dad140f2-eea9-598b-a3ea-647ef865ea71")
+	)
+	(wire
+		(pts
+			(xy 35.56 74.93)
+			(xy 35.56 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc9e0445-d2ed-5486-b841-b367ed9f0065")
 	)
 	(wire
 		(pts
@@ -4316,36 +4022,47 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 38.1)
-			(xy 45.72 41.91)
+			(xy 50.8 220.98)
+			(xy 60.96 220.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "97b7a947-f9a9-54fb-b05b-6feda97357e1")
+		(uuid "a55b573c-61aa-5069-8257-32f8bb01cd51")
 	)
 	(wire
 		(pts
-			(xy 45.72 49.53)
-			(xy 45.72 55.88)
+			(xy 55.88 60.96)
+			(xy 55.88 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aabf462a-21cf-5dc8-99d0-eeb8fede6e62")
+		(uuid "91d4b0ae-ddcb-518f-a4b8-e3bbc3f84f40")
 	)
 	(wire
 		(pts
-			(xy 45.72 55.88)
-			(xy 54.61 55.88)
+			(xy 55.88 60.96)
+			(xy 68.58 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3479b59d-8561-529c-b212-cbadf335cbb2")
+		(uuid "a71c1964-0213-56ca-b8d7-c03b135d93e3")
+	)
+	(wire
+		(pts
+			(xy 55.88 74.93)
+			(xy 55.88 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "335aca45-5717-5a6e-9d04-b0f7644187a9")
 	)
 	(wire
 		(pts
@@ -4382,28 +4099,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 220.98)
-			(xy 71.12 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef58801-a628-502e-bc52-ea0def3e21cb")
-	)
-	(wire
-		(pts
-			(xy 62.23 55.88)
-			(xy 71.12 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07846095-3a3c-532e-b930-71c460ac412a")
-	)
-	(wire
-		(pts
 			(xy 66.04 137.16)
 			(xy 66.04 139.7)
 		)
@@ -4437,36 +4132,36 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 55.88)
-			(xy 71.12 59.69)
+			(xy 78.74 220.98)
+			(xy 88.9 220.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b082ecae-3747-5738-ab0a-759659e2ceb2")
+		(uuid "964d9dd9-a903-5d1a-9e3e-1aa99695a539")
 	)
 	(wire
 		(pts
-			(xy 71.12 55.88)
-			(xy 83.82 55.88)
+			(xy 132.08 228.6)
+			(xy 142.24 228.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8dc34cba-95c6-587a-89d7-af49a7ad6f4a")
+		(uuid "8f3415ec-36f2-5d28-8c3c-254593b6ef43")
 	)
 	(wire
 		(pts
-			(xy 71.12 67.31)
-			(xy 71.12 69.85)
+			(xy 132.08 236.22)
+			(xy 142.24 236.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b35882ae-eab6-5b57-8024-902686c73db6")
+		(uuid "ebe5328a-3fb8-5293-b0d7-cae8ca5928d5")
 	)
 	(wire
 		(pts
@@ -4558,17 +4253,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 106.68)
-			(xy 167.64 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad3dee30-b3dd-5010-8cde-90dfb9bc2293")
-	)
-	(wire
-		(pts
 			(xy 160.02 76.2)
 			(xy 167.64 76.2)
 		)
@@ -4577,39 +4261,6 @@
 			(type default)
 		)
 		(uuid "f583c4a8-5998-593d-9077-bb896b8c9189")
-	)
-	(wire
-		(pts
-			(xy 238.76 71.12)
-			(xy 251.46 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd57a9bd-8408-581a-aec7-b5c448339a00")
-	)
-	(wire
-		(pts
-			(xy 238.76 76.2)
-			(xy 251.46 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "454daaf9-eedb-56da-a684-f368cdc4e978")
-	)
-	(wire
-		(pts
-			(xy 238.76 81.28)
-			(xy 271.78 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94ed1070-af27-57a1-8eed-125db278e2a7")
 	)
 	(wire
 		(pts
@@ -4754,143 +4405,17 @@
 		)
 		(uuid "e4229d0b-484c-5c85-8ec4-8593bfd1673a")
 	)
-	(wire
-		(pts
-			(xy 271.78 77.47)
-			(xy 271.78 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "870e1e5c-444a-525f-84e7-a16c03faccbe")
-	)
-	(wire
-		(pts
-			(xy 325.12 43.18)
-			(xy 325.12 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53c56fb9-3f37-5ba6-9799-83d83224dcd3")
-	)
-	(wire
-		(pts
-			(xy 325.12 43.18)
-			(xy 337.82 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ffbf164-78b2-59b5-a664-a97246f062ca")
-	)
-	(wire
-		(pts
-			(xy 325.12 54.61)
-			(xy 325.12 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94cb2238-ada7-5f86-972e-f49778300e04")
-	)
-	(wire
-		(pts
-			(xy 325.12 63.5)
-			(xy 330.2 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7f664c4-4076-5866-9da0-bfad1f25ccbf")
-	)
-	(wire
-		(pts
-			(xy 337.82 39.37)
-			(xy 337.82 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90225108-f78f-5934-9ccd-6d7183ec3eb5")
-	)
-	(wire
-		(pts
-			(xy 337.82 43.18)
-			(xy 350.52 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aac6afd9-9c95-5909-9ced-29b5a0025b86")
-	)
-	(wire
-		(pts
-			(xy 350.52 43.18)
-			(xy 350.52 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47c2214d-3e8d-5228-8a1d-590452dbe65c")
-	)
-	(wire
-		(pts
-			(xy 350.52 54.61)
-			(xy 350.52 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bb6bcfb-8c1d-518f-a01f-ef026402aedb")
-	)
-	(wire
-		(pts
-			(xy 350.52 63.5)
-			(xy 355.6 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad24f351-c840-539f-917f-34b15481d1dd")
-	)
-	(wire
-		(pts
-			(xy 375.92 48.26)
-			(xy 381 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "400c19e0-fc0f-5e69-8c2e-e3ee8be9fc4a")
-	)
-	(wire
-		(pts
-			(xy 375.92 55.88)
-			(xy 381 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "078ab9c0-e9ca-5333-9cf3-081b3e1de3b2")
-	)
 	(junction
-		(at 45.72 55.88)
+		(at 35.56 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "17498e75-adf6-570d-9735-1ba71c107b93")
+		(uuid "9f443a08-f61d-59c0-866b-a5e78f4c5e88")
+	)
+	(junction
+		(at 55.88 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6c72dde-0b2c-5db6-93f7-5e0ac9045e26")
 	)
 	(junction
 		(at 55.88 137.16)
@@ -4903,17 +4428,5 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "66b373b5-0eed-5367-9419-ee3ae7740074")
-	)
-	(junction
-		(at 71.12 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efeb0c1e-3f99-52d4-8e3e-0ad73a679d21")
-	)
-	(junction
-		(at 337.82 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01e77508-fc4a-53f2-9391-941157dd7e92")
 	)
 )
