@@ -1,0 +1,1009 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c69c0f0b-bd5f-591b-b899-cd1189869bb2")
+	(paper "A3")
+	(title_block
+		(title "1. Overview")
+		(date "2026-12-28")
+		(rev "A (draft)")
+		(company "Western Electric 2500 cell phone")
+		(comment 1 "Double-click a block to open its sheet")
+	)
+	(lib_symbols)
+	(sheet
+		(at 134.62 63.5)
+		(size 76.2 149.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 235 250 238 1)
+		)
+		(uuid "04506e0f-83d3-5ccc-859b-a017c1752079")
+		(property "Sheetname" "2. LilyGO board"
+			(at 134.62 62.23 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lilygo.kicad_sch"
+			(at 134.62 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V_EN" output
+			(at 134.62 83.82 180)
+			(uuid "e03b3613-d74a-5bb8-8e31-b1f281dddfe5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLIC_FR" output
+			(at 210.82 83.82 0)
+			(uuid "b1a1390f-54d8-5579-9dff-46367859be1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SLIC_RM" output
+			(at 210.82 91.44 0)
+			(uuid "e0fd7b60-eaeb-5c9e-859c-1af50cc3deb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SLIC_SLEEP" output
+			(at 210.82 99.06 0)
+			(uuid "817f9e8f-7585-5a1f-9eb8-246e7219fdfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SLIC_SHK" input
+			(at 210.82 106.68 0)
+			(uuid "7773a6f3-65a6-58ab-a3b0-60da4cf82ca8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 210.82 134.62 0)
+			(uuid "16aa22ef-bfa4-5ac7-9c9d-868b30175af2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 210.82 142.24 0)
+			(uuid "b7da4813-add7-51e2-ae7c-b3c3a1382f75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_MCLK" output
+			(at 210.82 157.48 0)
+			(uuid "18365161-54ac-51bd-a2ba-a9152c95eacf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_BCLK" output
+			(at 210.82 165.1 0)
+			(uuid "22238730-6e0c-5f16-a799-e9e79e8310d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_LRCK" output
+			(at 210.82 172.72 0)
+			(uuid "2c264e4a-0d3e-5698-885c-c1dea0c970e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_TO_CODEC" output
+			(at 210.82 180.34 0)
+			(uuid "e3558757-e6f0-5622-82ff-fc10c7d17dec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_FROM_CODEC" input
+			(at 210.82 187.96 0)
+			(uuid "28b4ba36-6c49-59ae-bc0e-918c92db0e23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 63.5)
+		(size 66.04 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 253 243 232 1)
+		)
+		(uuid "f351e917-f3f4-5cb6-8d36-c5359722f036")
+		(property "Sheetname" "3. Battery and 5 V"
+			(at 25.4 62.23 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 118.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5V_EN" input
+			(at 91.44 83.82 0)
+			(uuid "1ae31324-4aa3-50af-bd8a-3e8f31def313")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 139.7)
+		(size 66.04 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 245 245 245 1)
+		)
+		(uuid "e58d8124-3862-56d0-ba7a-ac00dd3b86b1")
+		(property "Sheetname" "6. Rear USB-C"
+			(at 25.4 138.43 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 25.4 179.07 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 276.86 63.5)
+		(size 73.66 60.96)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 235 243 252 1)
+		)
+		(uuid "7b4365fd-bbb1-5334-b321-5ac7b2bd1deb")
+		(property "Sheetname" "4. Phone line"
+			(at 276.86 62.23 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "line.kicad_sch"
+			(at 276.86 125.73 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SLIC_FR" input
+			(at 276.86 83.82 180)
+			(uuid "8ee2d80d-c181-51d1-b2e6-5dc749bc0f42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLIC_RM" input
+			(at 276.86 91.44 180)
+			(uuid "40d6066e-ff48-5b99-9f42-2aa83d910110")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLIC_SLEEP" input
+			(at 276.86 99.06 180)
+			(uuid "fa734ad2-1e80-5795-b9e4-57bb3351a725")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLIC_SHK" output
+			(at 276.86 106.68 180)
+			(uuid "b023b711-849c-529f-91b6-0c8166a8641b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TO_PHONE" input
+			(at 350.52 106.68 0)
+			(uuid "a5e8dedc-37c5-5cdc-8c9f-76243979facc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FROM_PHONE" output
+			(at 350.52 114.3 0)
+			(uuid "cd19021b-ec25-5620-bd92-3427e2acf0ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 276.86 147.32)
+		(size 73.66 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 242 236 250 1)
+		)
+		(uuid "3107856b-d64b-5f46-b900-749c56a89f6e")
+		(property "Sheetname" "5. Sound"
+			(at 276.86 146.05 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 276.86 207.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 276.86 195.58 180)
+			(uuid "e1a8ff17-24cd-56ec-a0b3-550e37295e04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 276.86 200.66 180)
+			(uuid "b6a19d91-5c3b-52e8-ad68-63b04d68c888")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_MCLK" input
+			(at 276.86 157.48 180)
+			(uuid "5f88caca-1a5a-5e49-9554-fd10f985de4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_BCLK" input
+			(at 276.86 165.1 180)
+			(uuid "bf448023-55cd-50c3-89b3-8158b3ec55c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_LRCK" input
+			(at 276.86 172.72 180)
+			(uuid "9cb725c2-bb5a-5c1b-a821-cf5622acdd5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_TO_CODEC" input
+			(at 276.86 180.34 180)
+			(uuid "63e8266b-47e9-5f3e-beb7-19341684d345")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_FROM_CODEC" output
+			(at 276.86 187.96 180)
+			(uuid "6b209817-2509-5066-a19b-2c4f46a5aed8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TO_PHONE" output
+			(at 350.52 170.18 0)
+			(uuid "31ada5f5-4c11-55c0-a6e4-6063dcbab3bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FROM_PHONE" input
+			(at 350.52 177.8 0)
+			(uuid "2ec175f6-4785-567e-b20c-526a25be7313")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 276.86 223.52)
+		(size 73.66 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 252 240 240 1)
+		)
+		(uuid "02ed387d-c1d9-5f9b-85d2-723264790eb2")
+		(property "Sheetname" "7. LED bar (optional)"
+			(at 276.86 222.25 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "bar.kicad_sch"
+			(at 276.86 250.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" bidirectional
+			(at 276.86 233.68 180)
+			(uuid "fa0b393b-8284-5f89-8a76-7591f819a001")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 276.86 241.3 180)
+			(uuid "9fcd5bc1-ad89-5e52-ae23-3f7e1a9b4580")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "ESP32-S3 computer, LTE radio,\nSIM, and battery charger, all on\none ready-made board"
+		(exclude_from_sim no)
+		(at 138.43 68.58 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "af712d13-3e01-5744-b26a-4e0d4ba0ae8e")
+	)
+	(text "Two 18650 cells, protection,\nand a 5 V supply that is on\nonly for calls and ringing"
+		(exclude_from_sim no)
+		(at 29.21 91.44 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "f151b49b-9d4f-5be3-bfcf-cbf0b43c306b")
+	)
+	(text "Charging and programming,\nin place of the RJ11.\nReaches the LilyGO board\nthrough VBUS and a USB plug"
+		(exclude_from_sim no)
+		(at 29.21 149.86 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "0be025d9-f4d1-50cd-a07f-63314ef15b39")
+	)
+	(text "AG1171: talk power, bell\nringing, handset detection"
+		(exclude_from_sim no)
+		(at 306.07 71.12 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "3748e2c7-fe71-5f0e-9057-22266cd43af7")
+	)
+	(text "Codec and amplifiers"
+		(exclude_from_sim no)
+		(at 306.07 154.94 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "79fded14-ffe3-5be6-8ecf-1625656ccb7f")
+	)
+	(text "Battery or signal level"
+		(exclude_from_sim no)
+		(at 306.07 233.68 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "62a7ac84-5452-5173-a104-f184435f8333")
+	)
+	(text "Western Electric 2500 cell phone"
+		(exclude_from_sim no)
+		(at 25.4 17.78 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+				(color 90 110 150 1)
+			)
+			(justify left top)
+		)
+		(uuid "3dd203fc-3fa7-5d52-8d00-16fb237d7462")
+	)
+	(text "A stock Touch-Tone desk phone that streams its calls to a server over LTE data. The phone keeps its own bell, keypad, handset and network."
+		(exclude_from_sim no)
+		(at 25.4 26.67 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "562960c2-34fd-5f91-bf3b-12d02f3b17e1")
+	)
+	(text "Three circuit boards:  1. the main board, which carries the LilyGO board and the AG1171.  2. the small rear USB-C board.  3. the LED bar behind the face plate."
+		(exclude_from_sim no)
+		(at 25.4 35.56 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "46756576-1be2-5dee-9050-882765b44b26")
+	)
+	(text "Power supplies (+BATT, VBUS, +5V, +3V3, +3.3VA) join by name between sheets. Everything else follows the wires shown here."
+		(exclude_from_sim no)
+		(at 25.4 43.18 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "0c4fcb47-0c0b-56ba-8314-d1f2791cab88")
+	)
+	(text "Keypad: there are no wires to it. The ESP32 listens for its tones.\nThis phone cannot reach 911 unless the server's calling provider supports it."
+		(exclude_from_sim no)
+		(at 25.4 193.04 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "011bee1c-ac14-5048-b8d3-7f98e1ab5312")
+	)
+	(wire
+		(pts
+			(xy 91.44 83.82)
+			(xy 134.62 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6581b7dd-bb6b-561e-8ea7-549fecb74879")
+	)
+	(wire
+		(pts
+			(xy 210.82 83.82)
+			(xy 276.86 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "947a5413-ab60-57ee-bd2e-e3ab1af4a1f8")
+	)
+	(wire
+		(pts
+			(xy 210.82 91.44)
+			(xy 276.86 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03184ace-da01-5613-839a-e9df16ecc9fd")
+	)
+	(wire
+		(pts
+			(xy 210.82 99.06)
+			(xy 276.86 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caaa3e7e-73ec-53ab-832d-065acc8edff0")
+	)
+	(wire
+		(pts
+			(xy 210.82 106.68)
+			(xy 276.86 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65d511d8-8c57-5cf9-8fdc-b4c54cc7554d")
+	)
+	(wire
+		(pts
+			(xy 210.82 134.62)
+			(xy 261.62 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78b80832-2666-50e2-b307-437a347ba5d4")
+	)
+	(wire
+		(pts
+			(xy 210.82 142.24)
+			(xy 254 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8114cd97-5508-53c2-9069-8a2a8ad45fa4")
+	)
+	(wire
+		(pts
+			(xy 210.82 157.48)
+			(xy 276.86 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cef45efd-c0be-5489-99c1-a4625d37ac36")
+	)
+	(wire
+		(pts
+			(xy 210.82 165.1)
+			(xy 276.86 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b3d17e9-4865-59b6-99ac-fbeaa54f470a")
+	)
+	(wire
+		(pts
+			(xy 210.82 172.72)
+			(xy 276.86 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a7288ea-56e6-55d4-a2ff-5bd56288345e")
+	)
+	(wire
+		(pts
+			(xy 210.82 180.34)
+			(xy 276.86 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae94007c-e22d-58a8-8818-3bee0c0a1a0a")
+	)
+	(wire
+		(pts
+			(xy 210.82 187.96)
+			(xy 276.86 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "778dfb73-6f85-5989-af34-e88e6dffaaae")
+	)
+	(wire
+		(pts
+			(xy 254 142.24)
+			(xy 254 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551068cc-4696-5fa9-91f5-065958055015")
+	)
+	(wire
+		(pts
+			(xy 254 200.66)
+			(xy 254 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "339fc687-8dec-549c-85ae-f38ddd64b610")
+	)
+	(wire
+		(pts
+			(xy 254 200.66)
+			(xy 276.86 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b98f58a9-a57d-52db-b937-aec7ada0f622")
+	)
+	(wire
+		(pts
+			(xy 254 241.3)
+			(xy 276.86 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f34ed7c-cb3f-5718-b09c-b8c0e25a87d1")
+	)
+	(wire
+		(pts
+			(xy 261.62 134.62)
+			(xy 261.62 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b061b0c5-e24c-528e-91d3-36a146e2bb9d")
+	)
+	(wire
+		(pts
+			(xy 261.62 195.58)
+			(xy 261.62 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70e75f4d-419b-5044-bb09-d86c829fee99")
+	)
+	(wire
+		(pts
+			(xy 261.62 195.58)
+			(xy 276.86 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78207dbf-1ed2-5276-953f-bba8bd5000f8")
+	)
+	(wire
+		(pts
+			(xy 261.62 233.68)
+			(xy 276.86 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2c5255f-ebca-5021-965e-0e352f43d489")
+	)
+	(wire
+		(pts
+			(xy 350.52 106.68)
+			(xy 375.92 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d623b015-e395-5d93-a569-39cca3ead9c6")
+	)
+	(wire
+		(pts
+			(xy 350.52 114.3)
+			(xy 368.3 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d932d2-c785-5f46-875c-e493ee096c5a")
+	)
+	(wire
+		(pts
+			(xy 350.52 170.18)
+			(xy 375.92 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ba3ca88-6725-5ed5-8944-4a80a5aaa2b1")
+	)
+	(wire
+		(pts
+			(xy 350.52 177.8)
+			(xy 368.3 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cb2a85b-5cb0-5ab5-a958-cdb9fd642c75")
+	)
+	(wire
+		(pts
+			(xy 368.3 114.3)
+			(xy 368.3 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f2cde56-d1fb-52a3-91e0-ed2493dcb00c")
+	)
+	(wire
+		(pts
+			(xy 375.92 106.68)
+			(xy 375.92 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d295fe97-c5cc-5006-beae-93609cf7b00b")
+	)
+	(junction
+		(at 254 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba36342c-1957-5e43-994d-afd9c9947af5")
+	)
+	(junction
+		(at 261.62 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "238edfef-0712-52d1-b401-f1bbd647eb40")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
