@@ -4,6 +4,9 @@ The custom board version of the [protoboard design](../carrier/README.md). Build
 use the same LilyGO board, battery, hook contact and phone wiring. That README covers the parts they share, including how to
 borrow the hook contact, so read it too.
 
+The LilyGO plugs straight into the main board with its battery side up. No cables run between them.
+
+![The LilyGO on the main board, with the LilyGO and its holder drawn as plain blocks](pictures/stack.jpg)
 ![Main board](pictures/main-board-3d.jpg)
 
 **This phone cannot reach 911** unless the server's calling provider supports it, and it is dead when the battery, the LTE
@@ -11,12 +14,10 @@ signal or the server is down. Keep another phone for emergencies.
 
 Nothing here has been built, ordered or simulated, and there is no firmware.
 
-**Before ordering the main board, do the [camera socket check](#check-the-camera-socket-first).** The board depends on it.
-
 | Board | Size | What is on it |
 |---|---|---|
-| [main-board](main-board) | 80 x 48 mm, 4 layers | 5 V supply, Ag1171, surge protection, codec, connectors |
-| [led-bar](led-bar) (optional) | 50 x 14 mm, 2 layers | Ten red LEDs and their driver, for behind the keypad face plate |
+| [main-board](main-board) | 111 x 48 mm, 4 layers | Sockets for the LilyGO, 5 V supply, Ag1171, surge protection, codec, connectors |
+| [signal-bar](signal-bar) | 17.8 x 11.6 mm, 2 layers | A five-segment LED bar that you press to see the signal strength |
 
 Each folder has the KiCad 10 project, a schematic PDF, an assembly drawing PDF and a `jlcpcb` folder with the order files.
 
@@ -27,103 +28,107 @@ Each folder has the KiCad 10 project, a schematic PDF, an assembly drawing PDF a
 | 5 V supply | Two booster modules | One booster, about 4.96 V, for the phone line and sound |
 | Sound | PCM5102 and PCM1808 modules | ES8311 codec and TLV9062 amplifiers, the same circuit as slic-wart |
 | Sound clocks | Made by the PCM1808 module | Made by the ESP32 |
-| Connection to the LilyGO | Wires on its header pins | One flat cable to its camera socket, plus a battery cable |
-| 3.3 V for the logic | From the LilyGO | Made on the board from the battery, always on (U203) |
+| Connection to the LilyGO | Wires on its header pins | Its header pins plug into two 16-pin sockets |
+| 2 A fuse | In the battery wire | On the board (F201) |
 | Cell put in backward | A diode blows the fuse | A transistor (Q201) keeps this board off |
 | ESP32 crashes while ringing | Its reset ends the ring | A timer on the board also ends it, after about 3 to 7 s |
-| LED bar | MCP23017 at 0x20 | LP5012 at 0x14 |
+| Lights | Ten-segment bar, MCP23017 at 0x20 | Five segments and a button, straight from ESP32 pins |
 
-These ESP32 pins moved, because the header's I2C pins are not on the camera socket:
+The ESP32 pins the two versions share are the same. These are only used here, or do another job here:
 
 | Signal | Protoboard | Custom board |
 |---|---|---|
-| SDA, SCL | IO3, IO2 | IO40, IO38 |
-| I2S_LRCK | IO38 | IO1 |
-| I2S_MCLK | none | IO41 |
+| I2S_MCLK (to the codec) | none | IO40 |
 | SOUND_EN | IO40 | none |
+| BAR_1 to BAR_5 | none | IO1, IO41, IO35, IO11, IO12 |
+| BAR_BTN | none | IO13 |
 
-All the others are the same.
+**Leave the LilyGO's SD card slot and camera socket empty.** The signal bar uses their pins.
+
+## Plugging in the LilyGO
+
+1. Solder two 16-pin, 0.1 inch pin headers to the LilyGO with **the long pins on its ESP32 side**, the side away from the battery
+   holder. **Pins on the battery side would swap the two rows** and put the battery on the wrong pin.
+2. Screw four 11 mm M2.5 standoffs to the main board. The usual 8.5 mm tall socket plus the 2.5 mm plastic of the header makes
+   11 mm.
+3. Turn the LilyGO battery side up, with its ESP32 end over the end marked ESP32 END and its USB-C sockets over the edge marked
+   USB-C SIDE. Press it into the sockets, then screw it to the standoffs.
+
+Check before the first power-up, with no cell in the holder: the pin printed BAT on the LilyGO must beep to the F201 end nearest J102,
+and not to ground.
+
+From the bottom of the main board to the top of the cell is about 36 mm, plus 3 mm to leave free underneath.
 
 ## Connectors on the main board
 
 | | Goes to | Notes |
 |---|---|---|
-| J101 | LilyGO camera socket | One 24-pin, 0.5 mm pitch flat cable, under 15 cm. Carries every signal. Lift the latch, slide the cable in, close the latch |
-| J201 | LilyGO header pins | JST XH, 3 pins: 1 BAT (printed VBAT), 2 GND, 3 VBUS. Use 22 AWG wire or thicker for BAT and GND |
+| J101, J102 | LilyGO pin rows R and L | 1 x 16 sockets, 2.54 mm pitch, 8.5 mm tall |
 | J301 | The phone's two line terminals | TIP (green), RING (red). **Up to 72 V while ringing** |
 | J103 | The borrowed hook contact | Either way around |
-| J104 | LED bar | A standard Qwiic cable |
+| J104 | Signal bar | JST SH, 7 pins, 1.0 mm pitch |
 
-- **Solder a 2 A fuse into the BAT wire at the LilyGO end** (Littelfuse 0251002). It protects the wire as well as the board.
-- **The VBUS wire is optional and can be thin.** It only tells the ESP32 that the charger is plugged in. The flat cable is too
-  thin for the current the bell takes, so the battery needs its own wires.
-- **The camera can't be used**, because its socket is taken.
-- **The LilyGO's pin rows look mirrored from its cell holder side.** Go by its printed pin names, and check BAT, GND and VBUS
-  with a meter before plugging anything in.
+### Signal bar cable
 
-### J101 pin by pin
+Seven wires, JST SH plugs on both ends, **wired 1 to 1**. Many ready-made cables are crossed over, so check pin 1 to pin 1
+with a meter.
 
-The two sockets face each other, so the numbers run backward: pin 1 here meets pin 24 on the LilyGO.
+| Pin | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| Signal | GND | BAR_BTN | BAR_5 | BAR_4 | BAR_3 | BAR_2 | BAR_1 |
+| ESP32 | | IO13 | IO12 | IO11 | IO35 | IO41 | IO1 |
 
-| J101 | LilyGO | ESP32 | Signal | | J101 | LilyGO | ESP32 | Signal |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 24 | GND | GND | | 11 | 14 | IO39 | I2S_BCLK |
-| 3 | 22 | IO47 | SLIC_FR | | 12 | 13 | IO21 | 5V_EN |
-| 4 | 21 | IO15 | HOOK | | 13 | 12 | IO40 | SDA |
-| 5 | 20 | IO16 | I2S_TO_CODEC | | 16 | 9 | IO14 | SLIC_SHK |
-| 7 | 18 | IO36 | SLIC_RM | | 18 | 7 | IO9 | VBUS_SNS |
-| 8 | 17 | IO37 | I2S_FROM_CODEC | | 20 | 5 | IO41 | I2S_MCLK |
-| 9 | 16 | IO38 | SCL | | 22 | 3 | IO1 | I2S_LRCK |
-| 10 | 15 | GND | GND | | 23 | 2 | GND | GND |
+## Signal bar
 
-The rest are the camera's own supplies and control pins. They stay unconnected.
+![Signal bar, front](pictures/signal-bar-front.jpg)
+![Signal bar, button side](pictures/signal-bar-back.jpg)
 
-## Check the camera socket first
+The whole little board is the button. The LED bar shows through the face plate, and a small push button sits on the back.
+Hold the board loosely in a guide with a fixed post behind the button. Pressing the bar pushes the button against the post, with
+about a quarter of a millimeter of travel.
 
-LilyGO's files don't mark pin 1 on the socket. This board assumes pin 1 is at the end nearest the VBUS and GND header pins.
-Check it with no power, no USB and no cell:
-
-1. Set a meter to beep on continuity and hold one lead on a GND header pin.
-2. Touch the other lead to the socket's solder legs, counting from the end nearest the VBUS and GND header pins.
-3. **Legs 2, 15 and 24 beep: the board is right.** Legs 1, 10 and 23 beep instead: don't order, the board has to be changed.
-4. Look inside the socket for the side its metal contacts are on. J101's contacts are on the bottom, against the board.
-   - LilyGO's also on the bottom: buy a cable with its bare contacts on the **same side** at both ends (often called type A).
-   - LilyGO's on the top: buy one with them on **opposite sides** (often called type D).
+- **The bar isn't picked yet**: five segments, 10 pins, about 10 x 12.6 mm body, pin rows 7.62 mm apart. Kingbright's DC-05 family is that size. The board assumes pins 1 to 5 are the
+  positive leads and 10 to 6 the negative ones. Check yours with a meter's diode setting before soldering. If it is the other way
+  around, fit it turned by 180 degrees; the segments then count the other way, which firmware can fix.
+- Solder the LED bar last and trim its leads flush. The button is only 1.5 mm tall. The cable connector beside it is about 4.3 mm tall,
+  so the post has to reach past it.
 
 ## Ordering
 
 Upload the three files in a board's `jlcpcb` folder together: the zip, `bom.csv` and `positions.csv`.
 
-- **Main board:** 4 layers, 1.6 mm, assembly on the top side. JLCPCB fits 75 parts. Choose plugged vias: U401
+- **Main board:** 4 layers, 1.6 mm, assembly on the top side. JLCPCB fits 78 parts. Choose plugged vias: U401
   has four in its center pad.
-- **LED bar:** 2 layers, 1.6 mm, assembly on the top side. JLCPCB fits all 16 parts.
-- **Solder by hand:** U303 (the Ag1171), J103, J201 and J301.
+- **Signal bar:** 2 layers, 1.6 mm, assembly on the top side, which is the button side. JLCPCB fits the button and the connector.
+- **Solder by hand:** J101, J102, J103, J301 and U303 (the Ag1171) on the main board, and the LED bar.
 - Every part was matched pin by pin against JLCPCB's own part drawings to set its direction. Still look at the preview before
-  paying, above all at the diodes, LEDs, chips
-  and J101, whose legs must sit on its pads: JLCPCB measures that part from a different point, which `positions.csv` corrects for. If the Fabrication Toolkit plugin remakes the files, check them again, because
+  paying, above all at the diodes and chips. If the Fabrication Toolkit plugin remakes the files, check them again, because
   its built-in corrections differ.
 - After any change to a board, refill the copper areas and remake all three files.
 
-The plugs, cables and other loose parts are in the purchasing app under "Cellular 2500", version "Custom PCB".
+The sockets, standoffs, cable and other loose parts are in the purchasing app under "Cellular 2500", version "Custom PCB".
 
 ## Mounting
 
-- Main board: four 3.2 mm holes for M3 screws, 4 mm in from each corner. The Ag1171 is the tallest part, 12 mm above the board.
-  Leave 3 mm under the board, and keep metal away from the pins below J301 and U303.
-- LED bar: two 2.2 mm holes for M2 screws, 2.6 mm in from the ends and 3 mm down from the connector edge. The LEDs are 4 mm
-  apart, 36 mm from first to last. The connector stands about 3 mm tall on the same side as the LEDs.
-- **The number card window hasn't been measured.** Check it against the LED bar before ordering that board.
+- Main board: two 3.2 mm holes for M3 screws, 4 mm in from the two corners on the Ag1171 edge. The four 2.7 mm holes are for the LilyGO's
+  standoffs; screws from below can hold the other edge through them.
+- Leave 3 mm under the board, and keep metal away from the pins below J301 and U303.
+- **The phone's network block takes the space this stack was drawn for**, so the stack has to hang above it. How is still open.
+- The LilyGO's Wi-Fi antenna is at the ESP32 END. The main board has no copper under it. Keep steel, such as the ringer, away from that end.
+- The LilyGO's USB-C sockets face out over the long edge, about 9 mm above the main board.
 
 ## Firmware notes
 
 The [protoboard notes](../carrier/README.md#firmware-notes) apply, except these:
 
-- Run the I2S port as master: 48 kHz, main clock 12.288 MHz on IO41, LRCK on IO1.
-- I2C is on IO40 (SDA) and IO38 (SCL). Leave the LilyGO's camera supplies off.
+- Run the I2S port as master: 48 kHz, main clock 12.288 MHz on IO40, LRCK on IO38.
 - Set `5V_EN` high, wait for the supply to settle, then set up the codec over I2C (address 0x18). The codec's analog side has no
   power while `5V_EN` is low, so set it up again each time.
-- Choose the board version when building the firmware. The pins differ, so a program can't safely probe for it.
-- The LEDs are on the driver's OUT0 to OUT9, left to right (D601 to D610). OUT10 and OUT11 are unused.
+- IO40 is a clock here and a sound enable on the protoboard, so set the board version when building the firmware. Only this board has a
+  codec (I2C address 0x18), so looking for it with `5V_EN` high may tell the versions apart. Try that on real hardware first.
+- A high pin lights its segment. BAR_1 is pin 1 of the LED bar.
+- BAR_BTN reads low while the bar is pressed. IO13 can wake the ESP32 from deep sleep. Read the signal strength from the modem, light the
+  bar for a few seconds, then turn it off.
 - The ring timer is a last resort. Keep the hardware watchdog and the 2 second limit on each ring burst.
 
 ## Checks done

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "filename": "led-bar.kicad_pro",
+    "filename": "signal-bar.kicad_pro",
     "version": 3
   },
   "schematic": {
@@ -65,7 +65,7 @@
   "text_variables": {},
   "sheets": [
     [
-      "7331c574-8743-554e-9e11-b48a3d996408",
+      "56441a2f-e8cc-5327-9e75-b02d079be385",
       "Root"
     ]
   ],

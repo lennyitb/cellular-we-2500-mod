@@ -27,7 +27,7 @@
 			(color 235 250 238 1)
 		)
 		(uuid "f7001bf2-881d-557a-90b9-265c3c26a0d0")
-		(property "Sheetname" "2. Cable to the LilyGO"
+		(property "Sheetname" "2. LilyGO sockets"
 			(at 134.62 62.23 0)
 			(effects
 				(font
@@ -50,6 +50,16 @@
 		(pin "5V_EN" output
 			(at 134.62 83.82 180)
 			(uuid "44441f7a-e062-53b7-9fe3-236f9b88084a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BAT_RAW" output
+			(at 134.62 91.44 180)
+			(uuid "3334bf6c-4f41-57ae-ac6d-d396621cca69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -180,7 +190,7 @@
 			(color 253 243 232 1)
 		)
 		(uuid "0695cae2-7e45-5b9d-8fe5-69f38a9127f7")
-		(property "Sheetname" "3. Battery and supplies"
+		(property "Sheetname" "3. Battery and 5 V"
 			(at 25.4 62.23 0)
 			(effects
 				(font
@@ -203,6 +213,16 @@
 		(pin "5V_EN" input
 			(at 91.44 83.82 0)
 			(uuid "223f513a-5572-5ebf-bf1c-6a61673ab88d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BAT_RAW" input
+			(at 91.44 91.44 0)
+			(uuid "2fcf7dbc-dead-5b5d-8b15-3306837f86d6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -444,7 +464,7 @@
 			)
 		)
 	)
-	(text "Cable to the LilyGO, which holds\nthe ESP32, LTE radio, SIM, cell\nand charger. Also the hook\nswitch and LED bar sockets."
+	(text "Sockets for the LilyGO, which\nholds the ESP32, LTE radio, SIM,\ncell and charger. Also the hook\nswitch and signal bar."
 		(exclude_from_sim no)
 		(at 138.43 106.68 0)
 		(effects
@@ -454,11 +474,11 @@
 			)
 			(justify left top)
 		)
-		(uuid "429be762-7b5a-58f1-833b-17b41a3f6107")
+		(uuid "5600e2db-3a53-5b84-9bd7-da1b93884a82")
 	)
-	(text "Reversed-cell protection,\n3.3 V always on, and 5 V\nonly for calls and ringing"
+	(text "Fuse, reversed-cell protection,\nand a 5 V supply that is on\nonly for calls and ringing"
 		(exclude_from_sim no)
-		(at 29.21 93.98 0)
+		(at 29.21 99.06 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -466,7 +486,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "306d170d-053d-540f-8fbc-8e44291196a1")
+		(uuid "328360e9-a12d-56af-b8de-7a8e0e3e05c0")
 	)
 	(text "AG1171: talk power, bell\nringing, handset detection,\nring timer"
 		(exclude_from_sim no)
@@ -505,7 +525,7 @@
 		)
 		(uuid "93142cf5-6422-5c90-b1a2-4f0ddb4bd1be")
 	)
-	(text "The custom circuit board version. It replaces the protoboard. The LilyGO board still stands apart and joins it with one flat cable and one battery cable."
+	(text "The custom circuit board version. It replaces the protoboard. The LilyGO board plugs into it, battery side up, with no cables between them."
 		(exclude_from_sim no)
 		(at 25.4 26.67 0)
 		(effects
@@ -515,9 +535,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "8048dddb-350f-513b-ab1e-c62df7200730")
+		(uuid "161a1647-1f41-594d-9a63-d126fdcbed72")
 	)
-	(text "The LED bar is a small separate board with its own KiCad project, in ../led-bar."
+	(text "The signal bar is a small separate board with its own KiCad project, in ../signal-bar."
 		(exclude_from_sim no)
 		(at 25.4 35.56 0)
 		(effects
@@ -527,7 +547,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "d459d3a4-2984-5bd5-bea5-d05a30bb81a8")
+		(uuid "af957887-9d55-5177-a1f4-ff300f272c17")
 	)
 	(text "Power supplies (+BATT, VBUS, +5V, +3V3, +3.3VA) join by name between sheets. Everything else follows the wires shown here."
 		(exclude_from_sim no)
@@ -563,6 +583,17 @@
 			(type default)
 		)
 		(uuid "83f9363b-0b84-564d-8300-c1b73946678c")
+	)
+	(wire
+		(pts
+			(xy 91.44 91.44)
+			(xy 134.62 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cafa82ff-584a-53e1-84de-387a9da6c560")
 	)
 	(wire
 		(pts
