@@ -57,6 +57,36 @@
 				(justify left)
 			)
 		)
+		(pin "BATT_NTC" input
+			(at 134.62 91.44 180)
+			(uuid "ec1cf6ed-f9d0-53fd-9b28-14167cafa9d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CHG_OFF" output
+			(at 134.62 157.48 180)
+			(uuid "9e16cbd3-d3c9-584a-b02e-ac0b3dacfc6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBUS_SNS" input
+			(at 134.62 165.1 180)
+			(uuid "df5eea95-e50e-5f9f-8536-b9cbd10726e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "SLIC_FR" output
 			(at 210.82 83.82 0)
 			(uuid "b1a1390f-54d8-5579-9dff-46367859be1d")
@@ -220,6 +250,16 @@
 				(justify right)
 			)
 		)
+		(pin "BATT_NTC" output
+			(at 91.44 91.44 0)
+			(uuid "c9dd268e-e285-5640-8b35-e716e5673cc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "cellular-2500"
 				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2"
@@ -261,6 +301,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "CHG_OFF" input
+			(at 91.44 157.48 0)
+			(uuid "73cd0093-f23f-53db-85aa-1e52e64e903e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VBUS_SNS" output
+			(at 91.44 165.1 0)
+			(uuid "0294d244-e394-5602-a9d0-9c67cdee6d8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -713,6 +773,39 @@
 			(type default)
 		)
 		(uuid "6581b7dd-bb6b-561e-8ea7-549fecb74879")
+	)
+	(wire
+		(pts
+			(xy 91.44 91.44)
+			(xy 134.62 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c2468e4-4e2d-5e07-b83a-d3ae6e2f7df4")
+	)
+	(wire
+		(pts
+			(xy 91.44 157.48)
+			(xy 134.62 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f486b36a-070b-59b5-b3f9-2b9c55aa29b4")
+	)
+	(wire
+		(pts
+			(xy 91.44 165.1)
+			(xy 134.62 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c451afe6-45a7-5b18-8ecd-cdf09d26b0c7")
 	)
 	(wire
 		(pts
