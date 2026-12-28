@@ -2551,9 +2551,9 @@
 		(at 238.76 101.6)
 		(uuid "8bdfe09a-69ec-51fd-a59f-fbadf356702c")
 	)
-	(text "This board stands by itself, because its cell holder is on the underside. Solder the pins\non the top side and run a short cable (10 to 15 cm) to the protoboard. Use thicker wire\nfor BAT and GND. L1 to L16 are header J1 and R1 to R16 are header J2, seen from the\ncomponent side with the ESP32 antenna at the top."
+	(text "This board lies upside down by itself, cell on top. Bring the pins out on the cell holder side\nand run a short cable (10 to 15 cm) to the protoboard. Use thicker wire for BAT and GND.\nL1 to L16 are header J1 and R1 to R16 are header J2."
 		(exclude_from_sim no)
-		(at 124.46 167.64 0)
+		(at 124.46 165.1 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -2561,7 +2561,20 @@
 			)
 			(justify left top)
 		)
-		(uuid "4a59e3e3-5f82-5fe8-b502-522d31b7cb3c")
+		(uuid "e6cf5946-04b5-57b2-b743-19d23363441a")
+	)
+	(text "Drawn from the COMPONENT side, ESP32 antenna at the top.\nFrom the cell holder side the two rows swap places."
+		(exclude_from_sim no)
+		(at 124.46 176.53 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+				(color 170 60 40 1)
+			)
+			(justify left top)
+		)
+		(uuid "16f4f6b8-a488-5c50-89c3-af007d7b1359")
 	)
 	(rectangle
 		(start 12.7 25.4)

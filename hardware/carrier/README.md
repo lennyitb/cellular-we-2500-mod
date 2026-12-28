@@ -16,8 +16,12 @@ It is meant to be built by hand on protoboard. Every part is a ready-made module
 
 ## How it is put together
 
-- **The LilyGO board stands by itself**, because its cell holder is on the underside. Solder its header pins on the top side
-  and run a short cable, 10 to 15 cm, to the protoboard. Use thicker wire for `BAT` and `GND`: ringing takes about 1 A.
+- **The LilyGO board stands by itself**, lying upside down with the cell on top and its sockets toward the phone's base.
+  Otherwise the cell holder hits the keypad. Bring the header pins, or bare wires, out on the cell holder side, and run a
+  short cable, 10 to 15 cm, to the protoboard. Use thicker wire for `BAT` and `GND`: ringing takes about 1 A.
+- **The pin rows look mirrored from the cell holder side.** The schematic shows the component side. With the ESP32 antenna at
+  the top, row L (header J1) is on the left from the component side but on the right from the cell holder side. Go by the
+  printed pin names, and check `BAT`, `GND` and `VBUS` with a meter before connecting anything.
 - **One 18650 goes in the LilyGO's own holder.** The LilyGO charges it at up to 0.5 A and protects it.
 - **Rear USB-C** is a ready-made USB-C panel extension cable from the old RJ11 hole to the socket marked ESP-USB. It must carry
   data as well as power. It charges the phone and programs the ESP32.
