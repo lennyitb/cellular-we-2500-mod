@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "filename": "main-board.kicad_pro",
+    "version": 3
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "priority": 2147483647,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Power",
+        "clearance": 0.15,
+        "track_width": 0.3,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "priority": 1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "HV",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 0,
+        "pcb_color": "rgba(200, 40, 40, 1.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+BATT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/4. Phone line/TIP"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/4. Phone line/RING"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D301-+)"
+      }
+    ]
+  },
+  "text_variables": {},
+  "sheets": [
+    [
+      "b2ea2b7a-bd46-50ad-94b3-3467a29fadd2",
+      "Root"
+    ],
+    [
+      "f7001bf2-881d-557a-90b9-265c3c26a0d0",
+      "2. Cables to the LilyGO"
+    ],
+    [
+      "0695cae2-7e45-5b9d-8fe5-69f38a9127f7",
+      "3. Battery and 5 V"
+    ],
+    [
+      "1f8ead28-65fa-5872-b4cd-e383d39cda8f",
+      "4. Phone line"
+    ],
+    [
+      "cecbae6d-741c-5ec5-a2fe-ffdc38cbe34a",
+      "5. Sound"
+    ]
+  ],
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_connection": 0.0,
+        "solder_mask_to_copper_clearance": 0.0,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.6,
+        "min_text_thickness": 0.1
+      },
+      "track_widths": [
+        0.0,
+        0.2,
+        0.3,
+        0.5,
+        0.8
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.3
+        }
+      ]
+    }
+  }
+}

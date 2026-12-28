@@ -6,7 +6,8 @@ A KiCad 10 schematic for turning a stock Western Electric 2500 into a cell phone
 **This phone cannot reach 911** unless the server's calling provider supports it, and it is dead when the battery, the LTE
 signal or the server is down. Keep another phone for emergencies.
 
-It is meant to be built by hand on protoboard. Every part is a ready-made module or has wire leads.
+It is meant to be built by hand on protoboard. Every part is a ready-made module or has wire leads. A
+[custom circuit board version](../pcb/README.md) does the same job.
 
 | Sheet | What is on it |
 |---|---|
