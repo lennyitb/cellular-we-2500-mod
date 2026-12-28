@@ -16,7 +16,7 @@ Nothing here has been built, ordered or simulated, and there is no firmware.
 
 | Board | Size | What is on it |
 |---|---|---|
-| [main-board](main-board) | 111 x 48 mm, 4 layers | Sockets for the LilyGO, 5 V supply, Ag1171, surge protection, codec, connectors |
+| [main-board](main-board) | 111 x 48 mm, 2 layers | Sockets for the LilyGO, 5 V supply, Ag1171, surge protection, codec, connectors |
 | [signal-bar](signal-bar) | 17.8 x 11.6 mm, 2 layers | A five-segment LED bar that you press to see the signal strength |
 
 Each folder has the KiCad 10 project, a schematic PDF, an assembly drawing PDF and a `jlcpcb` folder with the order files.
@@ -34,16 +34,20 @@ Each folder has the KiCad 10 project, a schematic PDF, an assembly drawing PDF a
 | ESP32 crashes while ringing | Its reset ends the ring | A timer on the board also ends it, after about 3 to 7 s |
 | Lights | Ten-segment bar, MCP23017 at 0x20 | Five segments and a button, straight from ESP32 pins |
 
-The ESP32 pins the two versions share are the same. These are only used here, or do another job here:
+Most ESP32 pins differ too. Here they follow the order of the parts on the board, so almost every track stays on the top side:
 
-| Signal | Protoboard | Custom board |
-|---|---|---|
-| I2S_MCLK (to the codec) | none | IO40 |
-| SOUND_EN | IO40 | none |
-| BAR_1 to BAR_5 | none | IO1, IO41, IO35, IO11, IO12 |
-| BAR_BTN | none | IO13 |
+| Signal | Protoboard | Custom board | | Signal | Protoboard | Custom board |
+|---|---|---|---|---|---|---|
+| SDA | IO3 | IO2 | | HOOK | IO15 | IO11 |
+| SCL | IO2 | IO3 | | SLIC_SHK | IO14 | IO12 |
+| I2S_MCLK | none | IO41 | | SLIC_FR | IO47 | IO13 |
+| I2S_BCLK | IO39 | IO40 | | SLIC_RM | IO36 | IO37 |
+| I2S_FROM_CODEC | IO37 | IO39 | | 5V_EN | IO21 | IO16 |
+| I2S_LRCK | IO38 | IO38 | | VBUS_SNS | IO9 | IO21 |
+| I2S_TO_CODEC | IO16 | IO15 | | BAR_BTN | none | IO14 |
+| SOUND_EN | IO40 | none | | BAR_1 to BAR_5 | none | IO1, IO47, IO9, IO36, IO35 |
 
-**Leave the LilyGO's SD card slot and camera socket empty.** The signal bar uses their pins.
+**Leave the LilyGO's SD card slot and camera socket empty.** This board uses their pins.
 
 ## Plugging in the LilyGO
 
@@ -75,8 +79,8 @@ with a meter.
 
 | Pin | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|
-| Signal | GND | BAR_BTN | BAR_5 | BAR_4 | BAR_3 | BAR_2 | BAR_1 |
-| ESP32 | | IO13 | IO12 | IO11 | IO35 | IO41 | IO1 |
+| Signal | GND | BAR_5 | BAR_4 | BAR_3 | BAR_BTN | BAR_2 | BAR_1 |
+| ESP32 | | IO35 | IO36 | IO9 | IO14 | IO47 | IO1 |
 
 ## Signal bar
 
@@ -93,11 +97,19 @@ about a quarter of a millimeter of travel.
 - Solder the LED bar last and trim its leads flush. The button is only 1.5 mm tall. The cable connector beside it is about 4.3 mm tall,
   so the post has to reach past it.
 
+## Layout
+
+![Top copper](pictures/main-board-copper-top.png)
+![Bottom copper](pictures/main-board-copper-bottom.png)
+
+The top carries the parts, nearly all the tracks and the 5 V supply. The bottom is one ground area, broken only by the TIP track, the two
+sound tracks to the Ag1171 and a few short jumps. Bends are arcs.
+
 ## Ordering
 
 Upload the three files in a board's `jlcpcb` folder together: the zip, `bom.csv` and `positions.csv`.
 
-- **Main board:** 4 layers, 1.6 mm, assembly on the top side. JLCPCB fits 78 parts. Choose plugged vias: U401
+- **Main board:** 2 layers, 1.6 mm, assembly on the top side. JLCPCB fits 78 parts. Choose plugged vias: U401
   has four in its center pad.
 - **Signal bar:** 2 layers, 1.6 mm, assembly on the top side, which is the button side. JLCPCB fits the button and the connector.
 - **Solder by hand:** J101, J102, J103, J301 and U303 (the Ag1171) on the main board, and the LED bar.
@@ -121,20 +133,20 @@ The sockets, standoffs, cable and other loose parts are in the purchasing app un
 
 The [protoboard notes](../carrier/README.md#firmware-notes) apply, except these:
 
-- Run the I2S port as master: 48 kHz, main clock 12.288 MHz on IO40, LRCK on IO38.
+- Run the I2S port as master: 48 kHz, main clock 12.288 MHz on IO41, LRCK on IO38.
 - Set `5V_EN` high, wait for the supply to settle, then set up the codec over I2C (address 0x18). The codec's analog side has no
   power while `5V_EN` is low, so set it up again each time.
-- IO40 is a clock here and a sound enable on the protoboard, so set the board version when building the firmware. Only this board has a
-  codec (I2C address 0x18), so looking for it with `5V_EN` high may tell the versions apart. Try that on real hardware first.
-- A high pin lights its segment. BAR_1 is pin 1 of the LED bar.
-- BAR_BTN reads low while the bar is pressed. IO13 can wake the ESP32 from deep sleep. Read the signal strength from the modem, light the
+- Set the board version when building the firmware, because most pins differ from the protoboard.
+- VBUS_SNS is about 3.2 V while USB is plugged in. Read it as an ordinary on/off input.
+- A high pin lights its segment. BAR_1 is the segment farthest from the cable connector.
+- BAR_BTN reads low while the bar is pressed. IO14 can wake the ESP32 from deep sleep, and so can HOOK on IO11. Read the signal strength from the modem, light the
   bar for a few seconds, then turn it off.
 - The ring timer is a last resort. Keep the hardware watchdog and the 2 second limit on each ring burst.
 
 ## Checks done
 
 - KiCad's electrical and board rule checks report nothing, and both boards match their schematics.
-- The phone line copper is at least 0.6 mm from everything else on the outside layers and 0.3 mm on the inside ones. This was
+- The phone line copper is at least 0.6 mm from everything else on both sides. This was
   measured separately from KiCad's own check.
 
 **Not checked:** heat, sound quality, booster noise, and how the Ag1171 behaves with a stock 2500. Before connecting a phone,

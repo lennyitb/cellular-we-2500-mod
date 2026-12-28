@@ -1320,7 +1320,7 @@
 			)
 		)
 	)
-	(label "BAR_BTN"
+	(label "BAR_5"
 		(at 134.62 96.52 0)
 		(effects
 			(font
@@ -1328,9 +1328,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d0facc1c-4395-5232-ae94-58ac6e313f7b")
+		(uuid "4919a52f-aeab-59d5-8054-108d0792eeab")
 	)
-	(label "BAR_5"
+	(label "BAR_4"
 		(at 134.62 99.06 0)
 		(effects
 			(font
@@ -1338,9 +1338,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "10dc6a29-45be-5f1d-bbe6-db1d713aad4e")
+		(uuid "84ed475d-ee29-5f10-aac4-2c88c10aeac6")
 	)
-	(label "BAR_4"
+	(label "BAR_3"
 		(at 134.62 101.6 0)
 		(effects
 			(font
@@ -1348,9 +1348,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "1f329ab2-3807-5393-b756-eb923e23a510")
+		(uuid "cc2eda1d-b372-5e8e-a625-1876e56c1091")
 	)
-	(label "BAR_3"
+	(label "BAR_BTN"
 		(at 134.62 104.14 0)
 		(effects
 			(font
@@ -1358,7 +1358,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9d0ab5b2-3f86-501e-bf8f-9ffdc4720adc")
+		(uuid "3d9361d7-6d3d-5381-9511-dbafe9722a87")
 	)
 	(label "BAR_2"
 		(at 134.62 106.68 0)
@@ -1380,7 +1380,7 @@
 		)
 		(uuid "a159ba80-b5d5-59d8-86ac-2f48833a5898")
 	)
-	(label "BAR_1"
+	(label "BAR_5"
 		(at 207.01 99.06 180)
 		(effects
 			(font
@@ -1388,9 +1388,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "0a33b5c9-eabf-5fd6-98eb-a42bf4804165")
+		(uuid "fbbf8d9e-95c4-50d8-9bd4-8920c0e0ae19")
 	)
-	(label "BAR_2"
+	(label "BAR_4"
 		(at 207.01 104.14 180)
 		(effects
 			(font
@@ -1398,7 +1398,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "50e41eb6-2e04-5a7d-9e3f-7b9b9ab65ed2")
+		(uuid "5f2ffc84-e345-5362-90e0-881129c0e296")
 	)
 	(label "BAR_3"
 		(at 207.01 109.22 180)
@@ -1410,7 +1410,7 @@
 		)
 		(uuid "47df1463-c4df-5bd5-ad35-a546d73d32f0")
 	)
-	(label "BAR_4"
+	(label "BAR_2"
 		(at 207.01 114.3 180)
 		(effects
 			(font
@@ -1418,9 +1418,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "2988342e-999a-573d-8bd0-ad4b6c765607")
+		(uuid "69c18386-0fcf-550e-8d12-4390ecdf143b")
 	)
-	(label "BAR_5"
+	(label "BAR_1"
 		(at 207.01 119.38 180)
 		(effects
 			(font
@@ -1428,7 +1428,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "44dad449-09a3-5dfc-bf45-bd211ce3c480")
+		(uuid "512c1db7-3f06-5c34-89f4-76b0eb78246f")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1665,7 +1665,7 @@
 			)
 		)
 	)
-	(text "A high pin lights its segment. The 330 ohm resistors are on the main board (R108 to R112).\nPressing the bar connects BAR_BTN to ground.\nThe cable is wired 1 to 1: seven wires, 1.0 mm pitch JST SH plugs on both ends.\nThe pin order of the bar is assumed. Check it on the bar you buy before soldering: touch a segment's two leads\nto +3.3 V (through 330 ohm) and ground."
+	(text "A high pin lights its segment. The 330 ohm resistors are on the main board (R108 to R112).\nBAR_1 is the segment farthest from the cable connector.\nPressing the bar connects BAR_BTN to ground.\nThe cable is wired 1 to 1: seven wires, 1.0 mm pitch JST SH plugs on both ends.\nThe pin order of the bar is assumed. Check it on the bar you buy before soldering: touch a segment's two leads\nto +3.3 V (through 330 ohm) and ground."
 		(exclude_from_sim no)
 		(at 88.9 160.02 0)
 		(effects
@@ -1675,7 +1675,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "c4271f7d-a851-5574-9e1f-a3a8ecf9ff9c")
+		(uuid "3640e9da-abed-5f41-8665-7fb0bdb32694")
 	)
 	(wire
 		(pts
