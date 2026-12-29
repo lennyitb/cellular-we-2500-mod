@@ -151,3 +151,4 @@ The [protoboard notes](../carrier/README.md#firmware-notes) apply, except these:
 
 **Not checked:** heat, sound quality, booster noise, and how the Ag1171 behaves with a stock 2500. Before connecting a phone,
 power the board from a current-limited supply and measure the test pads: BATT, 5V and 3V3A.
+All four pads, with GND, sit along the top edge, clear of the LilyGO, so you can reach them with it plugged in.
