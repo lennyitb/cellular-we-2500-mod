@@ -3804,7 +3804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
 			(at 358.14 82.55 0)
 			(hide yes)
 			(effects
@@ -3822,7 +3822,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C335982"
+		(property "LCSC" ""
 			(at 358.14 82.55 0)
 			(hide yes)
 			(effects
@@ -3831,7 +3831,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "ROQANG"
+		(property "Manufacturer" "Rubycon"
 			(at 358.14 82.55 0)
 			(hide yes)
 			(effects
@@ -3840,7 +3840,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1A471M0607"
+		(property "MPN" "10ZLH470MEFC6.3X11"
 			(at 358.14 82.55 0)
 			(hide yes)
 			(effects

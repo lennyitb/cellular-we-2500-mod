@@ -109,10 +109,11 @@ sound tracks to the Ag1171 and a few short jumps. Bends are arcs.
 
 Upload the three files in a board's `jlcpcb` folder together: the zip, `bom.csv` and `positions.csv`.
 
-- **Main board:** 2 layers, 1.6 mm, assembly on the top side. JLCPCB fits 78 parts. Choose plugged vias: U401
-  has four in its center pad.
+- **Main board:** 2 layers, 1.6 mm, assembly on the top side. JLCPCB fits 77 parts, all allowed in its cheaper
+  Economic assembly. Plugged vias are optional, for the four in U401's center pad; they cost about $17 more.
 - **Signal bar:** 2 layers, 1.6 mm, assembly on the top side, which is the button side. JLCPCB fits the button and the connector.
-- **Solder by hand:** J101, J102, J103, J301 and U303 (the Ag1171) on the main board, and the LED bar.
+- **Solder by hand:** J101, J102, J103, J301, C206 and U303 (the Ag1171) on the main board, and the LED bar. C206 goes with its
+  + lead at the + mark, toward the LilyGO. It is up to 12.5 mm tall and stands beside the LilyGO, not under it.
 - Every part was matched pin by pin against JLCPCB's own part drawings to set its direction. Still look at the preview before
   paying, above all at the diodes and chips. If the Fabrication Toolkit plugin remakes the files, check them again, because
   its built-in corrections differ.
@@ -122,7 +123,8 @@ The sockets, standoffs, cable and other loose parts are in the purchasing app un
 
 ## Mounting
 
-- Main board: two 3.2 mm holes for M3 screws, 4 mm in from the two corners on the Ag1171 edge. The four 2.7 mm holes are for the LilyGO's
+- Main board: two 3.2 mm holes for M3 screws, 4 mm in from the sides and 3.5 mm down from the Ag1171 edge. The one by C206
+  needs a screw head no wider than 5.7 mm, and no washer. The four 2.7 mm holes are for the LilyGO's
   standoffs; screws from below can hold the other edge through them.
 - Leave 3 mm under the board, and keep metal away from the pins below J301 and U303.
 - **The phone's network block takes the space this stack was drawn for**, so the stack has to hang above it. How is still open.
