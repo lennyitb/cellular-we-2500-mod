@@ -2852,16 +2852,7 @@
 		)
 		(uuid "5ff031c4-7318-559f-b556-703a0161d2e2")
 	)
-	(label "BAR_4"
-		(at 81.28 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "50776f4e-d7d2-54be-9aa5-c64da3e54d2a")
-	)
+	(hierarchical_label "SS_BCLK" (shape output) (at 81.28 68.58 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6768a5c1-b802-5a6d-b797-fe45abb0f255"))
 	(text "IO35"
 		(exclude_from_sim no)
 		(at 19.05 70.104 0)
@@ -2874,16 +2865,7 @@
 		)
 		(uuid "b1e7cc31-4f93-5436-9ed2-85e0c5c20fa3")
 	)
-	(label "BAR_5"
-		(at 81.28 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eb88b496-fe22-583d-a259-a265b6fc319c")
-	)
+	(hierarchical_label "SS_FS" (shape output) (at 81.28 71.12 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7e552941-84db-5132-8100-7ab641657e85"))
 	(text "BOOT"
 		(exclude_from_sim no)
 		(at 19.05 72.644 0)
@@ -3181,10 +3163,6 @@
 		)
 		(uuid "5f368b92-e324-51d9-8311-5cfb143a74db")
 	)
-	(no_connect
-		(at 127 53.34)
-		(uuid "d2757d9d-4b51-5341-8bc4-cab3d9dc1e70")
-	)
 	(text "RX"
 		(exclude_from_sim no)
 		(at 110.49 54.864 0)
@@ -3196,10 +3174,6 @@
 			(justify left top)
 		)
 		(uuid "fbcf0765-b23b-50bf-bb9a-2c8e72ab3940")
-	)
-	(no_connect
-		(at 127 55.88)
-		(uuid "36654e14-0e80-51d5-9393-841a6f70dec6")
 	)
 	(text "3V3"
 		(exclude_from_sim no)
@@ -7728,4 +7702,8 @@
 		(color 0 0 0 0)
 		(uuid "fadd21b4-e9e6-58cd-9df5-a159c5e41655")
 	)
+	(wire (pts (xy 127 53.34) (xy 139.7 53.34)) (stroke (width 0) (type default)) (uuid "b182eb73-966b-5059-b580-67a49301ba74"))
+	(label "BAR_4" (at 139.7 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "72cd8cf3-8450-53fc-8390-6187168118f7"))
+	(wire (pts (xy 127 55.88) (xy 139.7 55.88)) (stroke (width 0) (type default)) (uuid "53fd6658-4787-544a-bfdd-2a9147b7d8bd"))
+	(label "BAR_5" (at 139.7 55.88 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "96b21604-15ab-53bf-b23b-51e003c106b2"))
 )

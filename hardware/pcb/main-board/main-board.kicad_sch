@@ -87,6 +87,8 @@
 				(justify right)
 			)
 		)
+		(pin "SS_BCLK" output (at 210.82 106.68 0) (uuid "474c2040-6244-5b53-8bcf-c8d480a05ad7") (effects (font (size 1.27 1.27)) (justify right)))
+		(pin "SS_FS" output (at 210.82 111.76 0) (uuid "184ce7be-2cc5-5a8a-8072-bbaad7e975a6") (effects (font (size 1.27 1.27)) (justify right)))
 		(pin "SLIC_SHK" input
 			(at 210.82 99.06 0)
 			(uuid "4bcf1ff7-fbea-5502-94c8-24e447dc8905")
@@ -293,6 +295,8 @@
 				(justify left)
 			)
 		)
+		(pin "SS_BCLK" input (at 276.86 106.68 180) (uuid "66e27bb0-71c5-597d-b089-13d663695612") (effects (font (size 1.27 1.27)) (justify left)))
+		(pin "SS_FS" input (at 276.86 111.76 180) (uuid "9cee8bba-8a2e-5725-a983-eaf60faf3d85") (effects (font (size 1.27 1.27)) (justify left)))
 		(pin "SLIC_SHK" output
 			(at 276.86 99.06 180)
 			(uuid "83a3e6f9-8e06-574d-9996-10cb1f446fd6")
@@ -488,7 +492,7 @@
 		)
 		(uuid "328360e9-a12d-56af-b8de-7a8e0e3e05c0")
 	)
-	(text "AG1171: talk power, bell\nringing, handset detection,\nring timer"
+	(text "AG1171 or super-slic: talk\npower, bell ringing, handset\ndetection, ring timer"
 		(exclude_from_sim no)
 		(at 306.07 71.12 0)
 		(effects
@@ -776,4 +780,6 @@
 			(page "1")
 		)
 	)
+	(wire (pts (xy 210.82 106.68) (xy 276.86 106.68)) (stroke (width 0) (type default)) (uuid "8662475e-33f3-5dc0-8e8e-d87b4aa52184"))
+	(wire (pts (xy 210.82 111.76) (xy 276.86 111.76)) (stroke (width 0) (type default)) (uuid "45f95495-7b88-5ff4-84f2-a3cce7942922"))
 )
