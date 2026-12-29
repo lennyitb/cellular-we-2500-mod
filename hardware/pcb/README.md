@@ -139,7 +139,7 @@ about a quarter of a millimeter of travel.
 ![Bottom copper](pictures/main-board-copper-bottom.png)
 
 The top carries the parts, nearly all the tracks and the 5 V supply. The bottom is one ground area, broken only by the TIP and RING tracks, the two
-sound tracks to the Ag1171, three tracks to the super-slic's pins, two to the signal bar and a few short jumps. Bends are arcs.
+sound tracks to the Ag1171, three tracks to the super-slic's pins, two to the signal bar and a few short jumps. Tracks run as long curves made of arcs, with straight pieces only where they fit. The tightest curves are the short ones at the small chip pins.
 
 ## Ordering
 
