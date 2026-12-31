@@ -109,6 +109,8 @@ the same size). The lying-down single-sided version does not fit.
 
 - **Power:** the booster was sized for the Ag1171's 480 mA peak. The super-slic's design figures are 80 mA idle, 220 mA in a call and 255 mA while
   ringing one phone. The board turns it off between calls, like the Ag1171, and the hook contact still wakes the ESP32.
+  Its [sleep mode](https://github.com/lennyitb/super-slic/blob/main/hardware/single-sided/README.md#sleep-mode) draws roughly 0.7 mA (calculated), for
+  firmware that keeps `5V_EN` on between calls. Keep the codec off then, or it would draw more than the sleeping module.
 - **Sound:** the super-slic has its own codec, so U401, U402 and U403 do nothing. Hold LRCK (IO38) low and they stay switched off. See [Turning the
   codec off](#turning-the-codec-off).
 - **Ringing:** the super-slic makes the ring itself, so the ring timer on this board does not limit it. Its firmware needs that limit.
