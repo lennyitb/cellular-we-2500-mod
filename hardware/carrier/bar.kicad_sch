@@ -1,0 +1,4818 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "48bd0e3d-b6af-59b0-9d72-0ad36a5ff119")
+	(paper "A3")
+	(title_block
+		(title "6. LED bar (optional)")
+		(date "2026-12-28")
+		(rev "A (draft)")
+		(company "Western Electric 2500 cell phone")
+		(comment 1 "For the keypad face plate")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x04"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "cellular-2500:MCP23017"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -15.24 46.99 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MCP23017"
+				(at -15.24 44.45 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://ww1.microchip.com/downloads/en/devicedoc/20001952c.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Microchip MCP23017 16-pin I2C port expander, DIP-28"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MCP23017_0_1"
+				(rectangle
+					(start -15.24 43.18)
+					(end 15.24 -43.18)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MCP23017_1_1"
+				(pin input line
+					(at -17.78 38.1 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 30.48 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 20.32 0)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 10.16 0)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 0 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 -12.7 0)
+					(length 2.54)
+					(name "INTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 -17.78 0)
+					(length 2.54)
+					(name "INTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -17.78 -25.4 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -17.78 -30.48 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 45.72 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -45.72 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 39.37 180)
+					(length 2.54)
+					(name "GPA0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 34.29 180)
+					(length 2.54)
+					(name "GPA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 29.21 180)
+					(length 2.54)
+					(name "GPA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 24.13 180)
+					(length 2.54)
+					(name "GPA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 19.05 180)
+					(length 2.54)
+					(name "GPA4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 13.97 180)
+					(length 2.54)
+					(name "GPA5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 8.89 180)
+					(length 2.54)
+					(name "GPA6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 3.81 180)
+					(length 2.54)
+					(name "GPA7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -1.27 180)
+					(length 2.54)
+					(name "GPB0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -6.35 180)
+					(length 2.54)
+					(name "GPB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -11.43 180)
+					(length 2.54)
+					(name "GPB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -16.51 180)
+					(length 2.54)
+					(name "GPB3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -21.59 180)
+					(length 2.54)
+					(name "GPB4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -26.67 180)
+					(length 2.54)
+					(name "GPB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -31.75 180)
+					(length 2.54)
+					(name "GPB6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -36.83 180)
+					(length 2.54)
+					(name "GPB7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED:HDSP-4830"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BAR"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "HDSP-4830"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Display:HDSP-4830"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://docs.broadcom.com/docs/AV02-1798EN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10-element LED arrays, high efficient red"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "display LED array"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "HDSP?48*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HDSP-4830_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+						(xy 1.27 0)
+						(xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27)
+						(xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "HDSP-4830_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_2_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_3_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_4_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_5_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_6_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_7_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_8_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_9_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "HDSP-4830_10_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 12.7 25.4)
+		(end 406.4 243.84)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 90 110 150 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5f43dcdd-1b6d-5b90-b209-bc071b05f75a")
+	)
+	(text "A small separate protoboard behind the keypad face plate"
+		(exclude_from_sim no)
+		(at 14.605 26.924 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(color 90 110 150 1)
+			)
+			(justify left top)
+		)
+		(uuid "2e0bb1f0-1b51-5c85-8599-3aeda9c7089b")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 38.1 76.2 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6adff202-9b51-52a8-a903-b0ad930d96a2")
+		(property "Reference" "J601"
+			(at 17.78 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Cable from the LilyGO Qwiic socket"
+			(at 17.78 65.024 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c19422d-5a5d-540c-be54-73f96aa143b8")
+		)
+		(pin "2"
+			(uuid "86c28dd5-de9d-5136-8540-871ea9572a26")
+		)
+		(pin "3"
+			(uuid "667bbda9-dc98-5ade-8402-d8ae95638a30")
+		)
+		(pin "4"
+			(uuid "a409a794-9247-54b3-885d-52ee6fbe4eba")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "J601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "cellular-2500:MCP23017")
+		(at 139.7 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2461f677-b9e6-55e9-94fc-3fc118912bf5")
+		(property "Reference" "U601"
+			(at 143.51 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCP23017-E/SP"
+			(at 143.51 76.454 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 139.7 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCP23017-E/SP"
+			(at 139.7 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "12"
+			(uuid "9ccedd2d-6eb1-5a1e-ac35-10501c20cdde")
+		)
+		(pin "13"
+			(uuid "eb74a86a-9925-5422-9fac-249122376ade")
+		)
+		(pin "18"
+			(uuid "7cbbd49b-7316-5a2d-abe8-2a21cdbbd1c3")
+		)
+		(pin "15"
+			(uuid "9f3a127a-6a14-58d9-8176-bc1391b9567c")
+		)
+		(pin "16"
+			(uuid "90289488-2da2-51ea-b686-22bce73b3904")
+		)
+		(pin "17"
+			(uuid "3b1b2cc5-a683-558b-b6ac-078936136e68")
+		)
+		(pin "20"
+			(uuid "eccd8d34-5386-5b07-9f8e-adc04062bc9b")
+		)
+		(pin "19"
+			(uuid "84f5489b-00c9-5c79-9be7-b277517ac864")
+		)
+		(pin "11"
+			(uuid "23c48626-217c-5e5a-9c04-b51608e36aed")
+		)
+		(pin "14"
+			(uuid "16171ef5-7d9b-54df-bf03-7366a0be2e25")
+		)
+		(pin "9"
+			(uuid "2167ebeb-1191-5d71-8976-36e67882862a")
+		)
+		(pin "10"
+			(uuid "0852d2a5-7b35-5978-b364-10f3b5a85d29")
+		)
+		(pin "21"
+			(uuid "808da702-f689-5488-877b-66236c8b254f")
+		)
+		(pin "22"
+			(uuid "9b84aca3-2293-5f88-bd1f-adfd835b2ad5")
+		)
+		(pin "23"
+			(uuid "e37b9c0e-0f91-5be2-be55-6d4d6cad30fe")
+		)
+		(pin "24"
+			(uuid "2fa0e622-9d85-57d9-b968-12b65a5ed035")
+		)
+		(pin "25"
+			(uuid "666af02f-a6f9-5fe9-bf3d-17f9abc157ad")
+		)
+		(pin "26"
+			(uuid "85b52fc2-78b1-5d0b-8ac9-28f6d707d8b1")
+		)
+		(pin "27"
+			(uuid "dec3b373-0554-535d-be4d-fffe269fa719")
+		)
+		(pin "28"
+			(uuid "0cb772c8-137d-5765-83a2-d08697cf8336")
+		)
+		(pin "1"
+			(uuid "a03b0cd6-f24a-5d8f-b1d0-11c64568b1bf")
+		)
+		(pin "2"
+			(uuid "bc4da83f-e89d-5df8-aa05-676688c7f8ba")
+		)
+		(pin "3"
+			(uuid "4d5c1178-8d04-59e5-b12c-1ec671e3feb8")
+		)
+		(pin "4"
+			(uuid "7af3e074-41ae-57a2-aa84-df71f03ecf07")
+		)
+		(pin "5"
+			(uuid "84d596a9-f12b-5c54-a817-ac769e91a4b8")
+		)
+		(pin "6"
+			(uuid "248c846c-7894-5125-b2cc-517395ea39d5")
+		)
+		(pin "7"
+			(uuid "8f939183-1a42-543a-83d7-f6957abad790")
+		)
+		(pin "8"
+			(uuid "a0c55f2c-d3bf-521c-a471-a819051ade13")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "U601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e1c68a37-75bf-5cb6-bb1a-e00280814228")
+		(property "Reference" "#PWR503"
+			(at 50.8 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41d93460-efb7-518c-9d15-92d5a14716ea")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "#PWR503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 88.9 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "766ca335-362c-5f7e-949e-0a2ba5ae84b0")
+		(property "Reference" "#PWR504"
+			(at 88.9 48.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 88.9 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e788547-caa8-5673-92a4-bcbcefa8c78e")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "#PWR504")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "SDA"
+		(shape bidirectional)
+		(at 73.66 101.6 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9985e323-a7c8-5b85-b1b0-cc3fc9eabb4d")
+	)
+	(hierarchical_label "SCL"
+		(shape bidirectional)
+		(at 91.44 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dbfd9a80-0c78-565d-b90f-aa25b761d201")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 170.18 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1c1aadf8-7867-506f-9d62-b54a5a6ab3a8")
+		(property "Reference" "C601"
+			(at 172.974 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 172.974 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "559a2449-1fb8-5b80-8f02-f80cacbe9ee1")
+		)
+		(pin "2"
+			(uuid "964dff3c-09f9-5590-a3b5-ff5ba7883551")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "C601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "55a4c7d0-4b42-50ff-ba30-545eef739b24")
+		(property "Reference" "#PWR506"
+			(at 170.18 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea794263-423e-5df9-bfc7-ab9d9b8a3c4c")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "#PWR506")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 106.68 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ec14b155-1a84-59af-af8c-3b79af451163")
+		(property "Reference" "#PWR507"
+			(at 106.68 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39ae1704-c936-5c51-8a82-19a08bcd7aee")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "#PWR507")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 121.92 139.7)
+		(uuid "8ba2946e-990d-5d11-84c3-8109458768db")
+	)
+	(no_connect
+		(at 121.92 144.78)
+		(uuid "082c361d-ece1-5976-8967-74ea2fa19ee6")
+	)
+	(no_connect
+		(at 121.92 152.4)
+		(uuid "7ca949b8-219a-5328-a68a-f391149ee098")
+	)
+	(no_connect
+		(at 121.92 157.48)
+		(uuid "c11d2606-809c-5647-8eca-219bad4fbb22")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 139.7 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "fa4cb54d-6203-57de-a4bd-829ee8d1f4ce")
+		(property "Reference" "#PWR508"
+			(at 139.7 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19e5fa69-34d5-5b30-b2fb-c7677bcb496f")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "#PWR508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3035a4d5-70d7-5721-8723-939eed5a3878")
+		(property "Reference" "D601"
+			(at 228.6 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 81.788 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 87.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 87.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 87.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 87.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66f69f27-bf94-5dcc-9d1e-f330c6b338af")
+		)
+		(pin "20"
+			(uuid "04e31a09-e011-51e8-a3d7-c64991b7259b")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 87.63 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d2130d27-e0fb-5e34-a39a-aab5ae4ad078")
+		(property "Reference" "R601"
+			(at 259.08 86.106 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 86.106 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 87.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 87.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "942feebc-ee04-5b7c-b08b-efb563403dd7")
+		)
+		(pin "2"
+			(uuid "68ec2839-1fc6-5844-9454-1d5dddec41ce")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 92.71 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aa7a066b-b525-53c5-84dd-6b6c2f906426")
+		(property "Reference" "D601"
+			(at 228.6 89.916 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 118.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 92.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f3c2e67f-1fab-5261-b15f-7c47f1cb485d")
+		)
+		(pin "19"
+			(uuid "55876c8b-0b3f-55ed-a0a3-e573d9b7b1c5")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 92.71 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e6b5b866-235c-5b9b-a526-6f0551de9719")
+		(property "Reference" "R602"
+			(at 259.08 91.186 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 91.186 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 92.71 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 92.71 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab004e34-2b34-5ccf-94eb-6b43f8b488d0")
+		)
+		(pin "2"
+			(uuid "28c482b2-96df-5487-a0b3-20051e02394d")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 97.79 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9011fa79-71db-525a-ab20-02eb48ab26b1")
+		(property "Reference" "D601"
+			(at 228.6 94.996 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 97.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "55ea963e-c655-5283-8d7f-a042a41af364")
+		)
+		(pin "18"
+			(uuid "d8bd93b9-4b7f-527f-aa15-cbe49848909c")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e884a9aa-c5d5-5a59-b2cb-2f4b5e64da51")
+		(property "Reference" "R603"
+			(at 259.08 96.266 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 96.266 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 97.79 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 97.79 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2322ed9c-9578-5301-818d-3609f4019362")
+		)
+		(pin "2"
+			(uuid "35eb7749-7683-52fe-bbf5-ba5706ae924a")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 102.87 0)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9a170125-b055-5a12-a127-9b287d924d9b")
+		(property "Reference" "D601"
+			(at 228.6 100.076 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 102.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 102.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 102.87 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "c1f1e811-6997-5219-a4aa-408cb5268669")
+		)
+		(pin "17"
+			(uuid "7bdf7b38-d52f-5709-a535-450f71e88fb3")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 102.87 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2d7074e9-5ca3-5194-8009-87dc6e9f68a2")
+		(property "Reference" "R604"
+			(at 259.08 101.346 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 101.346 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 102.87 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 102.87 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd5bbec8-badb-5e74-ad90-0308c7db7cc5")
+		)
+		(pin "2"
+			(uuid "8f2ea382-bf94-5c98-a2dc-fec485d1f46a")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R604")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 107.95 0)
+		(unit 5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e0f921ae-fade-5308-bd88-51c1d7a9d287")
+		(property "Reference" "D601"
+			(at 228.6 105.156 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 107.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "894ab8f1-aedb-588c-9f5f-c1051613036d")
+		)
+		(pin "16"
+			(uuid "f64cdcc6-d3b2-59ab-8b10-4ec651c268a1")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 107.95 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f29aa03f-1acf-53b2-8744-baa1602338e8")
+		(property "Reference" "R605"
+			(at 259.08 106.426 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 106.426 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 107.95 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 107.95 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af82fa2e-a208-547c-a961-41c8803a8332")
+		)
+		(pin "2"
+			(uuid "c13f79b1-d890-5fa6-8e6c-dceb063b3d16")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R605")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 113.03 0)
+		(unit 6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "85043c59-69c1-5cd8-a0d5-955fce8b8a43")
+		(property "Reference" "D601"
+			(at 228.6 110.236 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 138.43 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "1296a629-3ee3-58ae-a544-65d2a7becbf4")
+		)
+		(pin "15"
+			(uuid "32374ad8-2722-5f52-b400-2d26f3593e96")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 6)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 113.03 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5422908c-97da-57c1-99a4-df7bcfbfc876")
+		(property "Reference" "R606"
+			(at 259.08 111.506 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 111.506 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 113.03 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 113.03 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06f82a52-5b17-55bf-bd5b-617456e0b8c5")
+		)
+		(pin "2"
+			(uuid "6eb51edd-f860-5b19-a104-2661538b2477")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R606")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 118.11 0)
+		(unit 7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d7695878-78c8-54f0-acd0-d46e9b582c79")
+		(property "Reference" "D601"
+			(at 228.6 115.316 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 143.51 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 118.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 118.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 118.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 118.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "eefd60b0-4e9e-5690-97b1-1640f190aa08")
+		)
+		(pin "14"
+			(uuid "7bc59951-03a5-5b6a-a116-f16433fdd566")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 7)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 118.11 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "86228db9-930c-5971-8cc8-8ddc90dacdc6")
+		(property "Reference" "R607"
+			(at 259.08 116.586 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 116.586 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 118.11 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 118.11 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48d38b91-2938-5e36-9a78-a3e42680bffa")
+		)
+		(pin "2"
+			(uuid "d79ed7cc-c02e-5e92-b012-9b6955dfab62")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R607")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 123.19 0)
+		(unit 8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3eeb8293-c32d-5709-b376-56f43597d5ef")
+		(property "Reference" "D601"
+			(at 228.6 120.396 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 148.59 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "ccc54183-caa4-568d-9bc7-3887496104f3")
+		)
+		(pin "13"
+			(uuid "bf13a5ce-2f89-510d-996b-b6830143268e")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 8)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 123.19 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cca2e719-4ac9-5cbb-ac23-9b62967c616e")
+		(property "Reference" "R608"
+			(at 259.08 121.666 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 121.666 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 123.19 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 123.19 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "728c19fc-757e-55b6-b199-22a1383fb2aa")
+		)
+		(pin "2"
+			(uuid "face27f5-7cba-5165-828b-f2b3963e6168")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R608")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 128.27 0)
+		(unit 9)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6553200b-4100-571c-92ac-2a3e9987275b")
+		(property "Reference" "D601"
+			(at 228.6 125.476 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 153.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 128.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "55575501-1f16-5245-8bf1-21746237222f")
+		)
+		(pin "12"
+			(uuid "f02bf214-72f3-5f67-81da-35e7d8137ac9")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 9)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 128.27 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c8e456bd-4fcc-5eb0-a291-0d82808c607f")
+		(property "Reference" "R609"
+			(at 259.08 126.746 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 126.746 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 128.27 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 128.27 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6df4186e-6df5-5990-a017-b4765d7e97fa")
+		)
+		(pin "2"
+			(uuid "17f5011b-e330-59c8-95a5-95d38b19affc")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R609")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:HDSP-4830")
+		(at 228.6 133.35 0)
+		(unit 10)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fe1820e3-4d7e-5ccd-b1fe-d8b735645441")
+		(property "Reference" "D601"
+			(at 228.6 130.556 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDSP-4830"
+			(at 228.6 158.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Broadcom"
+			(at 228.6 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HDSP-4830"
+			(at 228.6 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "8b4cc870-fa02-5a8a-9c71-2cd31c43172c")
+		)
+		(pin "11"
+			(uuid "9da6d664-1f54-5d61-98c5-011ca62e9b54")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "D601")
+					(unit 10)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 269.24 133.35 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1437770e-7001-5597-a0c2-c20b89eef377")
+		(property "Reference" "R610"
+			(at 259.08 131.826 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 278.13 131.826 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 133.35 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 133.35 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12a1fc6e-458a-5781-8319-4c1c38315e94")
+		)
+		(pin "2"
+			(uuid "3f6f7a2a-7dc8-547b-a3a1-a38447cde090")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "R610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 157.48 138.43)
+		(uuid "183fc7ad-81d2-5059-bd72-00669729085a")
+	)
+	(no_connect
+		(at 157.48 143.51)
+		(uuid "76ae4c93-6974-598e-9293-9a8c62050bb3")
+	)
+	(no_connect
+		(at 157.48 148.59)
+		(uuid "e72e91aa-763a-5598-80c9-92ee754ab538")
+	)
+	(no_connect
+		(at 157.48 153.67)
+		(uuid "a84d8c6b-f33b-5094-b83a-a3490dc78c82")
+	)
+	(no_connect
+		(at 157.48 158.75)
+		(uuid "e6170bd5-2054-545e-a107-2815db530ed6")
+	)
+	(no_connect
+		(at 157.48 163.83)
+		(uuid "410fe441-bece-5903-a1c9-630a13e4f9d3")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e56ec45c-5ebe-5f6c-b731-8ebb9fa29608")
+		(property "Reference" "#PWR529"
+			(at 292.1 146.05 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1543dae-3956-5e6b-8464-700541f57bbb")
+		)
+		(instances
+			(project "cellular-2500"
+				(path "/c69c0f0b-bd5f-591b-b899-cd1189869bb2/02ed387d-c1d9-5f9b-85d2-723264790eb2"
+					(reference "#PWR529")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "D601 is one part: ten red bars in a DIP package.\nSegment 1 is the bottom of the bar, 10 the top.\nEach draws about 3 mA.\n\nIdeas for what it shows: battery level while\ncharging, signal strength for a few seconds\nafter the handset is lifted.\n\nThe LilyGO's Qwiic socket is under the board.\nA Qwiic cable with loose pins on the other end\ncarries GND, 3.3 V, SDA and SCL, in that order.\n\nLeave this board out and nothing else changes."
+		(exclude_from_sim no)
+		(at 309.88 76.2 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 60 80 130 1)
+			)
+			(justify left top)
+		)
+		(uuid "6519ad25-a3d9-5dd7-88b3-814b2c51c751")
+	)
+	(wire
+		(pts
+			(xy 43.18 73.66)
+			(xy 50.8 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65e2f8ee-94d4-537d-984a-dc999af8b828")
+	)
+	(wire
+		(pts
+			(xy 43.18 76.2)
+			(xy 58.42 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b863409-6b7b-5915-b838-54dfc9ded055")
+	)
+	(wire
+		(pts
+			(xy 43.18 78.74)
+			(xy 68.58 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4cd9dee-4c66-5a05-b1f2-fff5e7b9a520")
+	)
+	(wire
+		(pts
+			(xy 43.18 81.28)
+			(xy 63.5 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7616a1b7-82d2-51b3-925e-317b633ffc8e")
+	)
+	(wire
+		(pts
+			(xy 50.8 73.66)
+			(xy 50.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dd4f348-5a2b-502e-bcb0-2d297289e374")
+	)
+	(wire
+		(pts
+			(xy 58.42 58.42)
+			(xy 58.42 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6247054-f277-594b-b634-e7eb95421e1b")
+	)
+	(wire
+		(pts
+			(xy 58.42 58.42)
+			(xy 88.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d075ea5b-f14f-5a4b-b7af-c54304f15949")
+	)
+	(wire
+		(pts
+			(xy 63.5 81.28)
+			(xy 63.5 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd0f4e1c-c2da-54a7-a151-f319a7a6d717")
+	)
+	(wire
+		(pts
+			(xy 63.5 88.9)
+			(xy 91.44 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f366e573-e392-53ea-8848-e1592246507d")
+	)
+	(wire
+		(pts
+			(xy 68.58 78.74)
+			(xy 68.58 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "225201e6-fde3-5086-8e4f-b607400f0300")
+	)
+	(wire
+		(pts
+			(xy 68.58 96.52)
+			(xy 73.66 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f49859c8-6bec-58bf-946b-4346e4d3aabc")
+	)
+	(wire
+		(pts
+			(xy 73.66 96.52)
+			(xy 73.66 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1b575ea-f5eb-56a2-bd16-0d099937ff34")
+	)
+	(wire
+		(pts
+			(xy 73.66 96.52)
+			(xy 121.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "336d02dc-88f6-5563-a2f0-4312a7a2bdd4")
+	)
+	(wire
+		(pts
+			(xy 88.9 53.34)
+			(xy 88.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5334067a-d35f-5220-a76a-a3525311aae3")
+	)
+	(wire
+		(pts
+			(xy 88.9 58.42)
+			(xy 106.68 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b045670a-b1db-585c-bc8a-fef0aa5034c9")
+	)
+	(wire
+		(pts
+			(xy 91.44 83.82)
+			(xy 91.44 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faebcc0b-8d13-5b90-8d94-6d61d87cb50c")
+	)
+	(wire
+		(pts
+			(xy 91.44 88.9)
+			(xy 121.92 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c88e55b0-c775-5636-be83-5725685d561c")
+	)
+	(wire
+		(pts
+			(xy 106.68 58.42)
+			(xy 106.68 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69a0887e-9193-58f0-8603-ae648cfab2ca")
+	)
+	(wire
+		(pts
+			(xy 106.68 58.42)
+			(xy 139.7 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21ab323a-15e8-55d2-9076-32ec3b01405f")
+	)
+	(wire
+		(pts
+			(xy 106.68 106.68)
+			(xy 121.92 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e3f5dbb-55d7-50b2-9405-095cd135a6b6")
+	)
+	(wire
+		(pts
+			(xy 106.68 116.84)
+			(xy 106.68 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9834ead-791e-59ef-8ee3-2ce9c0688b4a")
+	)
+	(wire
+		(pts
+			(xy 106.68 116.84)
+			(xy 121.92 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c69a1609-7e87-5c6e-a87a-b61f71b497f0")
+	)
+	(wire
+		(pts
+			(xy 106.68 121.92)
+			(xy 106.68 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d48428d4-acfc-5c8e-8b90-56c088e43820")
+	)
+	(wire
+		(pts
+			(xy 106.68 121.92)
+			(xy 121.92 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c4d22cd-dfb6-5ded-abc6-431a218cef32")
+	)
+	(wire
+		(pts
+			(xy 106.68 127)
+			(xy 106.68 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8949923c-4c1f-528f-b021-30f81bd1f1a5")
+	)
+	(wire
+		(pts
+			(xy 106.68 127)
+			(xy 121.92 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "483f781f-438c-578f-b2f2-f4013922388b")
+	)
+	(wire
+		(pts
+			(xy 139.7 58.42)
+			(xy 139.7 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e67b7883-1c86-556d-a571-c4d6ab1cae75")
+	)
+	(wire
+		(pts
+			(xy 139.7 58.42)
+			(xy 170.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a7141f2-e3f6-523f-8eaa-92ca458b0952")
+	)
+	(wire
+		(pts
+			(xy 139.7 172.72)
+			(xy 139.7 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb1f1b3b-11c7-5ce3-8d8e-43232901c0cb")
+	)
+	(wire
+		(pts
+			(xy 157.48 87.63)
+			(xy 223.52 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b4d3b98-9a6e-5723-ae07-ef13b86b3efc")
+	)
+	(wire
+		(pts
+			(xy 157.48 92.71)
+			(xy 223.52 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b37609aa-4e12-56ef-87d9-d45fc6d04978")
+	)
+	(wire
+		(pts
+			(xy 157.48 97.79)
+			(xy 223.52 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adeb4c43-f0c9-53fb-9e8d-8a0058ed73fd")
+	)
+	(wire
+		(pts
+			(xy 157.48 102.87)
+			(xy 223.52 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0335e17b-9567-50ba-9f47-5ee05e2bcef1")
+	)
+	(wire
+		(pts
+			(xy 157.48 107.95)
+			(xy 223.52 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8110d189-822b-5671-9268-82fc1236d0a4")
+	)
+	(wire
+		(pts
+			(xy 157.48 113.03)
+			(xy 223.52 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bdef21a-cee1-5e2d-839a-005396727d7f")
+	)
+	(wire
+		(pts
+			(xy 157.48 118.11)
+			(xy 223.52 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52140e76-64b5-5214-99e8-1111588076ac")
+	)
+	(wire
+		(pts
+			(xy 157.48 123.19)
+			(xy 223.52 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b13790d0-7e15-5089-93a0-b0111495e421")
+	)
+	(wire
+		(pts
+			(xy 157.48 128.27)
+			(xy 223.52 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c2d9cbf-1c06-5487-86cd-b78940652a7c")
+	)
+	(wire
+		(pts
+			(xy 157.48 133.35)
+			(xy 223.52 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "190605e3-2698-52be-933c-1008a5e1e59f")
+	)
+	(wire
+		(pts
+			(xy 170.18 58.42)
+			(xy 170.18 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd57aaf4-0cef-541a-aa84-55ab7d3cd340")
+	)
+	(wire
+		(pts
+			(xy 170.18 67.31)
+			(xy 170.18 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64ed1ead-10de-5e9f-ae96-7683d4aea872")
+	)
+	(wire
+		(pts
+			(xy 233.68 87.63)
+			(xy 265.43 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efcc860c-0b10-59cd-830e-aa7547410aa6")
+	)
+	(wire
+		(pts
+			(xy 233.68 92.71)
+			(xy 265.43 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb81fcb7-c1c2-5927-8751-99d3cc10b0fc")
+	)
+	(wire
+		(pts
+			(xy 233.68 97.79)
+			(xy 265.43 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2503f671-a9b0-5884-b3c2-205958cefb64")
+	)
+	(wire
+		(pts
+			(xy 233.68 102.87)
+			(xy 265.43 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6b4eff3-41e2-54e4-a34e-5ab9afd52165")
+	)
+	(wire
+		(pts
+			(xy 233.68 107.95)
+			(xy 265.43 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d65289-ec57-5e61-98fa-b8b93c34fd57")
+	)
+	(wire
+		(pts
+			(xy 233.68 113.03)
+			(xy 265.43 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "325aceb8-4f10-5d52-a9f9-ac54bc4c8087")
+	)
+	(wire
+		(pts
+			(xy 233.68 118.11)
+			(xy 265.43 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6d7fcf7-7f5d-5f16-9678-463127fc9393")
+	)
+	(wire
+		(pts
+			(xy 233.68 123.19)
+			(xy 265.43 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "191230c3-5d67-53cb-8cd0-51db743d2f39")
+	)
+	(wire
+		(pts
+			(xy 233.68 128.27)
+			(xy 265.43 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71da4b91-78b3-54d7-b97f-53c23ce6da60")
+	)
+	(wire
+		(pts
+			(xy 233.68 133.35)
+			(xy 265.43 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9787f31b-3c3a-5271-9200-32bc5b39cba1")
+	)
+	(wire
+		(pts
+			(xy 273.05 87.63)
+			(xy 292.1 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eb772b3-e2ec-5125-907e-8f523517af7e")
+	)
+	(wire
+		(pts
+			(xy 273.05 92.71)
+			(xy 292.1 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a9a99a4-4d18-5f8e-b6c4-ccb504c6eea3")
+	)
+	(wire
+		(pts
+			(xy 273.05 97.79)
+			(xy 292.1 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b672dfc-9a0b-5781-ae6e-adede49c0df6")
+	)
+	(wire
+		(pts
+			(xy 273.05 102.87)
+			(xy 292.1 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c71510c4-a652-5a39-bca9-7a5aaa6a4117")
+	)
+	(wire
+		(pts
+			(xy 273.05 107.95)
+			(xy 292.1 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8276a434-8236-54dd-b02e-88893a0c7f54")
+	)
+	(wire
+		(pts
+			(xy 273.05 113.03)
+			(xy 292.1 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15b85b90-7fa5-5c8c-8881-3d0bc6c95779")
+	)
+	(wire
+		(pts
+			(xy 273.05 118.11)
+			(xy 292.1 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8685f590-d1b3-513c-8491-eace1bc9d005")
+	)
+	(wire
+		(pts
+			(xy 273.05 123.19)
+			(xy 292.1 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c2938a6-9c68-5c3a-9619-fdb54d8fa062")
+	)
+	(wire
+		(pts
+			(xy 273.05 128.27)
+			(xy 292.1 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ab45dcd-72c8-56ff-a99d-3e44f4f56e3b")
+	)
+	(wire
+		(pts
+			(xy 273.05 133.35)
+			(xy 292.1 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46a193a3-e383-5082-9816-2b2b7d6bd943")
+	)
+	(wire
+		(pts
+			(xy 292.1 87.63)
+			(xy 292.1 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d25727e8-7165-55cb-9e26-c5dceeb871d6")
+	)
+	(wire
+		(pts
+			(xy 292.1 92.71)
+			(xy 292.1 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9fa834b-8452-5337-9193-670b6b7515af")
+	)
+	(wire
+		(pts
+			(xy 292.1 97.79)
+			(xy 292.1 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23f90481-6cd2-53e2-908d-7e7ca42529bd")
+	)
+	(wire
+		(pts
+			(xy 292.1 102.87)
+			(xy 292.1 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79e6a34d-70cf-52d8-b8fe-27e6156eb0a6")
+	)
+	(wire
+		(pts
+			(xy 292.1 107.95)
+			(xy 292.1 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a9f91d4-d03f-55a3-9b53-7fb9fde60e88")
+	)
+	(wire
+		(pts
+			(xy 292.1 113.03)
+			(xy 292.1 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92395119-2754-5d84-8f33-2d6299c82d75")
+	)
+	(wire
+		(pts
+			(xy 292.1 118.11)
+			(xy 292.1 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40d66f7c-79db-5b45-8cfd-03922e8b9a2f")
+	)
+	(wire
+		(pts
+			(xy 292.1 123.19)
+			(xy 292.1 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e936b7e8-064f-56b3-9059-95aea715e496")
+	)
+	(wire
+		(pts
+			(xy 292.1 128.27)
+			(xy 292.1 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba1778b7-6062-5275-9cc5-c145b5a180ea")
+	)
+	(wire
+		(pts
+			(xy 292.1 133.35)
+			(xy 292.1 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acd4c161-c3ad-5673-8db5-685bbd94ad9a")
+	)
+	(junction
+		(at 88.9 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9974f940-f424-5792-b595-e3c378731516")
+	)
+	(junction
+		(at 91.44 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e62d85ef-63ff-5229-b272-dd99ccdd97bc")
+	)
+	(junction
+		(at 73.66 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14dd4379-6703-5219-acf3-c502724dc93a")
+	)
+	(junction
+		(at 106.68 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62d1eeaf-08f3-5df3-9d5a-718987ced63b")
+	)
+	(junction
+		(at 139.7 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "068f55d6-6fd4-59e9-a019-179a32d479ac")
+	)
+	(junction
+		(at 106.68 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56945c0d-f637-5902-ab5d-e96625af8d95")
+	)
+	(junction
+		(at 106.68 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "584af8b5-c5ff-5d41-97a2-9ad3ae209b98")
+	)
+	(junction
+		(at 292.1 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c807324-878b-5afd-b0fa-9014868ad4d8")
+	)
+	(junction
+		(at 292.1 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9333a53b-6cbb-5d70-9276-3bfce6af1129")
+	)
+	(junction
+		(at 292.1 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f1413c1-e132-5d80-af7c-edc429d550ab")
+	)
+	(junction
+		(at 292.1 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c785b02-601a-55b3-a62d-b5b19ecff314")
+	)
+	(junction
+		(at 292.1 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93257cf6-9ff1-5d93-a032-9cef726fa3f4")
+	)
+	(junction
+		(at 292.1 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07cf9363-6ab9-5b55-8824-a833d0d884a0")
+	)
+	(junction
+		(at 292.1 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78393ab1-f3ba-5a3d-8920-304f87ed9432")
+	)
+	(junction
+		(at 292.1 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf0d149b-a05d-5d3d-859e-3d10e84697a8")
+	)
+	(junction
+		(at 292.1 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "873f2d0f-6f35-50dc-a903-39c2e511724f")
+	)
+)

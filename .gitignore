@@ -1,0 +1,15 @@
+# KiCad
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.lck
+__pycache__/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+# KiCad 10 local history
+.history/
+
+# macOS
+.DS_Store
+._*

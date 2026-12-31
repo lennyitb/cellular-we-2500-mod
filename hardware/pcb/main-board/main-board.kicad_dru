@@ -1,0 +1,15 @@
+(version 1)
+# TIP, RING and the surge clamp carry up to 72 V while the bell rings, and up to
+# about 100 V during a surge. With a super-slic they can reach 118 V.
+# IPC-2221B asks for 0.6 mm on the outer layers for 51 to 150 V.
+
+(rule "Phone line"
+  (layer outer)
+  (condition "A.hasNetclass('HV') && A.NetName != B.NetName")
+  (constraint clearance (min 0.6mm)))
+
+# The strip along the top edge is full so that a super-slic fits. The parts themselves
+# are at least 0.5 mm apart; only the extra margin around them overlaps.
+(rule "Tight top edge"
+  (condition "A.Reference == 'J103' || A.Reference == 'J104' || A.Reference == 'J301'")
+  (constraint courtyard_clearance (min -0.5mm)))
