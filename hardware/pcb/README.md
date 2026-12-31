@@ -45,7 +45,7 @@ Most ESP32 pins differ too. Here they follow the order of the parts on the board
 | I2S_FROM_CODEC | IO37 | IO39 | | 5V_EN | IO21 | IO16 |
 | I2S_LRCK | IO38 | IO38 | | VBUS_SNS | IO9 | IO21 |
 | I2S_TO_CODEC | IO16 | IO15 | | BAR_BTN | none | IO14 |
-| SOUND_EN | IO40 | none | | BAR_1 to BAR_5 | none | IO1, IO47, IO9, IO43, IO44 |
+| SOUND_EN | IO40 | none, LRCK does it | | BAR_1 to BAR_5 | none | IO1, IO47, IO9, IO43, IO44 |
 
 BAR_4 and BAR_5 are the pins printed TX and RX. IO36 and IO35 carry SS_BCLK and SS_FS, which only a super-slic uses.
 
@@ -109,7 +109,8 @@ the same size). The lying-down single-sided version does not fit.
 
 - **Power:** the booster was sized for the Ag1171's 480 mA peak. The super-slic's design figures are 80 mA idle, 220 mA in a call and 255 mA while
   ringing one phone. The board turns it off between calls, like the Ag1171, and the hook contact still wakes the ESP32.
-- **Sound:** the super-slic has its own codec, so U401, U402 and U403 do nothing. Leave the ES8311 unconfigured.
+- **Sound:** the super-slic has its own codec, so U401, U402 and U403 do nothing. Hold LRCK (IO38) low and they stay switched off. See [Turning the
+  codec off](#turning-the-codec-off).
 - **Ringing:** the super-slic makes the ring itself, so the ring timer on this board does not limit it. Its firmware needs that limit.
 - **Firmware:** the super-slic has none yet, so nothing works with it until that is written. On the ESP32, run the sound port as TDM master with 16
   slots of 16 bits and use slot 0. Turn on IO37's pull-up, because R302 pulls that line down. Keep all five signals low or floating while
@@ -117,6 +118,18 @@ the same size). The lying-down single-sided version does not fit.
 - **High voltage:** TIP and RING can reach 118 V with a super-slic, instead of 72 V. The 0.6 mm spacing on this board covers both.
 - The module is 66 mm long and leaves about 0.7 mm to J103 and J301. It stands about 25 mm tall, lower than the cell on the LilyGO.
 - C305 and C306 can stay. Adding them to the super-slic's circuit simulation (generic part models) changed ringing and sound by almost nothing.
+
+## Turning the codec off
+
+The codec's sound clock is also its power switch, so this needs no extra ESP32 pin. While LRCK (IO38) runs, D401 keeps C419 charged and U403 makes
+the 3.3 V for the codec's analog side and both amplifiers. When LRCK stops low, R409 empties C419 and U403 switches off in about 20 ms.
+
+- **With a super-slic:** run its sound port on IO36 and IO35, and keep IO38 as an output held low. The codec section never turns on.
+- **With the Ag1171:** start the clocks before a call and stop them after it. Make sure LRCK stops low, because a steady high also counts as on.
+- **What it saves:** about 1.3 mA for the amplifiers and their half-supply (typical figures), plus whatever the codec's analog side draws. The
+  ES8311 is rated 8 mA when running. This only matters while `5V_EN` is on, because everything here is already off between calls.
+- **What stays on:** the ES8311's digital side runs from the LilyGO's 3.3 V. It powers up idle, and its datasheet gives 0 uA typical in power-down.
+  If the firmware has set the codec up, write 0x1F to register 0x00 before stopping the clocks.
 
 ## Signal bar
 
@@ -139,13 +152,13 @@ about a quarter of a millimeter of travel.
 ![Bottom copper](pictures/main-board-copper-bottom.png)
 
 The top carries the parts, nearly all the tracks and the 5 V supply. The bottom is one ground area, broken only by the TIP and RING tracks, the two
-sound tracks to the Ag1171, three tracks to the super-slic's pins, two to the signal bar and a few short jumps. Tracks run as long curves made of arcs, with straight pieces only where they fit. The tightest curves are the short ones at the small chip pins.
+sound tracks to the Ag1171, three tracks to the super-slic's pins, two to the signal bar, one to the codec's power switch and a few short jumps. Tracks run as long curves made of arcs, with straight pieces only where they fit. The tightest curves are the short ones at the small chip pins.
 
 ## Ordering
 
 Upload the three files in a board's `jlcpcb` folder together: the zip, `bom.csv` and `positions.csv`.
 
-- **Main board:** 2 layers, 1.6 mm, assembly on the top side. JLCPCB fits 77 parts, all allowed in its cheaper
+- **Main board:** 2 layers, 1.6 mm, assembly on the top side. JLCPCB fits 80 parts, all allowed in its cheaper
   Economic assembly. Plugged vias are optional, for the four in U401's center pad; they cost about $17 more.
 - **Signal bar:** 2 layers, 1.6 mm, assembly on the top side, which is the button side. JLCPCB fits the button and the connector.
 - **Solder by hand:** J101, J102, J103, J301, C206 and U303 (the Ag1171) or U305 (a super-slic) on the main board, and the LED bar. C206 goes with its
@@ -172,8 +185,8 @@ The sockets, standoffs, cable and other loose parts are in the purchasing app un
 The [protoboard notes](../carrier/README.md#firmware-notes) apply, except these:
 
 - Run the I2S port as master: 48 kHz, main clock 12.288 MHz on IO41, LRCK on IO38.
-- Set `5V_EN` high, wait for the supply to settle, then set up the codec over I2C (address 0x18). The codec's analog side has no
-  power while `5V_EN` is low, so set it up again each time.
+- Set `5V_EN` high, start the sound clocks, wait for the supply to settle, then set up the codec over I2C (address 0x18). The codec's analog
+  side has no power while `5V_EN` is low or LRCK is stopped, so set it up again each time.
 - Set the board version when building the firmware, because most pins differ from the protoboard.
 - VBUS_SNS is about 3.2 V while USB is plugged in. Read it as an ordinary on/off input.
 - A high pin lights its segment. BAR_1 is the segment farthest from the cable connector.
